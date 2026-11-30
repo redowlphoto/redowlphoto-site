@@ -25,7 +25,7 @@ description: "Tolv stemningsfulde naturfotografier fra Danmark – trykt på kra
   </div>
 </div>
 
-<h1>Kalender 2027 – Tolv Jyske Stemninger</h1>
+<h2 class="calendar-subhead">Et helt år med ro på væggen</h2>
 <p class="intro">
 Bring årstidernes ro med indenfor. Tolv stemningsfulde naturfotografier fra de stille morgentimer ved Mariager Fjord, Lille Vildmose og den jyske vestkyst – trykt på kraftigt 250 g/m² kunstpapir i A4-format (30,5 × 20,3 cm), der giver væggen et roligt, nordisk udtryk måned for måned.
 </p>
@@ -62,6 +62,18 @@ Bring årstidernes ro med indenfor. Tolv stemningsfulde naturfotografier fra de 
 </div>
 
 <style>
+/* Afstand mellem slideshow og overskrift */
+.mockup-container {
+  margin-bottom: 28px;
+}
+
+.calendar-subhead {
+  margin: 0 0 10px 0;
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
 /* Slideshow Styling */
 .cal-slider {
   position: relative;
@@ -206,92 +218,4 @@ Netop derfor har jeg lavet en samlet pris ved køb af to stk. ({{< price "calend
 
 <h2>Kvalitet og organisk udtryk</h2>
 <ul>
-  <li><strong>250 g/m² struktureret kunstpapir:</strong> Trykt på kraftigt, mat kunstpapir (op til 50 % genanvendt materiale), som giver billederne dybde uden generende genskin fra lamper og vinduer.</li>
-  <li><strong>Klassisk A4-format klar til ophæng:</strong> Måler 30,5 × 20,3 cm og er samlet med metalspiral og ophæng, så den er lige til at hænge op i stuen, på kontoret eller i sommerhuset.</li>
-  <li><strong>Skabt fra bunden af naturfotograf Allan Andersen:</strong> Alle tolv motiver er fotograferet af mig i den danske natur og trykkes først på bestilling for at undgå spild og overproduktion.</li>
-  <li><strong>Professionelt fotolaboratorium:</strong> Trykket udføres på et professionelt fotolaboratorium, som sikrer dybe toner og en naturtro farvegengivelse måned for måned.</li>
-  <li><strong>Levering:</strong> Sendes trygt og godt emballeret direkte til din dør – og fragten er gratis i Danmark og EU.</li>
-</ul>
-
-<!-- Mobil Sticky Købs-bjælke -->
-<div class="mobile-sticky-buy-bar">
-  <div class="sticky-buy-info">
-    <span class="sticky-title">Kalender 2027</span>
-    <span class="sticky-subtitle">{{< price "calendar" >}} kr • Gratis fragt</span>
-  </div>
-  <a href="/calendar2027_1" class="sticky-buy-btn">
-    Køb Kalender
-  </a>
-</div>
-
-<style>
-/* Skjul altid den mobile sticky-bar på desktop/PC som standard */
-.mobile-sticky-buy-bar {
-  display: none !important;
-}
-
-/* Aktiver og stil bjælken UDELUKKENDE på mobil (skærme under 768px) */
-@media screen and (max-width: 767px) {
-  .mobile-sticky-buy-bar {
-    display: flex !important;
-    position: fixed !important;
-    bottom: 0 !important;
-    left: 0 !important;
-    right: 0 !important;
-    width: 100% !important;
-    z-index: 999999 !important;
-    background-color: #1b2333 !important;
-    border-top: 1px solid #2d3748 !important;
-    padding: 12px 16px !important;
-    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.5) !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    box-sizing: border-box !important;
-  }
-  .sticky-buy-info {
-    display: flex !important;
-    flex-direction: column !important;
-    max-width: 60% !important;
-  }
-  .sticky-title {
-    color: #ffffff !important;
-    font-size: 0.85rem !important;
-    font-weight: 600 !important;
-    white-space: nowrap !important;
-    overflow: hidden !important;
-    text-overflow: ellipsis !important;
-  }
-  .sticky-subtitle {
-    color: #a0aec0 !important;
-    font-size: 0.75rem !important;
-  }
-  .sticky-buy-btn {
-    background-color: #2563eb !important;
-    color: #ffffff !important;
-    border: none !important;
-    padding: 10px 14px !important;
-    border-radius: 6px !important;
-    font-weight: 600 !important;
-    font-size: 0.85rem !important;
-    text-decoration: none !important;
-    white-space: nowrap !important;
-  }
-  body {
-    padding-bottom: 80px !important;
-  }
-}
-</style>
-
-<script>
-/* Script der styrer kalender-slideshowet */
-(function(){ 
-  var slides = document.querySelectorAll('.cal-slide'); 
-  if(!slides.length) return; 
-  var i = 0; 
-  setInterval(function(){ 
-    slides[i].classList.remove('is-active'); 
-    i = (i + 1) % slides.length; 
-    slides[i].classList.add('is-active'); 
-  }, 3500);
-})();
-</script>
+  <li><strong>250 g/
