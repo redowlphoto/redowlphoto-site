@@ -214,6 +214,14 @@ Netop derfor har jeg lavet en samlet pris ved køb af to stk. ({{< price "calend
 <p>Målet med billederne i denne kalender er at viderebringe stemningen ude fra naturen igennem et helt år, fanget på mange af mine absolutte yndlingssteder her i Jylland.</p>
 <p>Rejsen gennem året spænder bredt: Fra de stille, tågede morgener i Skjern Enge til den voldsomme naturkræft under en orkan i Hirtshals. Du vil opleve biderende sne og frost, fredfyldte aftener ved Mariager Fjord, farverige efterårsmorgener i Lille Vildmose og det vidstrakte, næsten ørkenlignende landskab ved Råbjerg Mile nær Skagen.</p>
 
+<h2>Om mig</h2>
+<p>
+Jeg arbejder kompromisløst med stemning, lys og det fysiske print. Mine fotografier er anerkendt og udstillet internationalt og i Danmark – blandt andet som Global Photographer of the Year 2025 og Scandinavian Monthly Winner i CEWE Photo Award 2026 – men for mig er priser ikke det vigtigste. Et godt foto for mig handler om at man kan finde glæde ved at se på dem igennem lang tid og hvordan de fungerer på en rigtig væg og ikke kun på sociale medier.
+</p>
+<p>
+Derfor er hvert motiv nøje afstemt i lys og toner, så det står skarpt og harmonisk i tryk – men også viderebringer stemningen fra den natur der omgiver os. Det er netop det følelse af ro, dem der har min kalender for 2026 giver udtryk for at de værdsætter.
+</p>
+
 <hr>
 
 <h2>Kvalitet og organisk udtryk</h2>
