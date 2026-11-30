@@ -1,9 +1,9 @@
 ---
 title: "Kalender 2027 - Naturstemninger fra Jylland"
-date: 2026-09-29
 draft: false
+showDate: false
 image: "/uploads/calendar-2027/kalender-2027-00-forside.jpg"
-description: "En hyldest til den jyske natur gennem et helt år. Trykt på professionelt kunstpapir."
+description: "Tolv stemningsfulde naturfotografier fra Danmark – trykt på kraftigt 250 g/m² kunstpapir i A4-format. Klar til ophæng og med gratis fragt i DK og EU."
 ---
 
 <div class="mockup-container">
@@ -27,7 +27,7 @@ description: "En hyldest til den jyske natur gennem et helt år. Trykt på profe
 
 <h1>Kalender 2027 – Tolv Jyske Stemninger</h1>
 <p class="intro">
-En hyldest til den rå, stille og uforfalskede natur i Jylland. Denne fotokalender samler tolv udvalgte landskaber fra mine yndlingssteder, trykt på eksklusivt kunstpapir, der bringer stemningen direkte ind i dit hjem.
+Bring årstidernes ro med indenfor. Tolv stemningsfulde naturfotografier fra de stille morgentimer ved Mariager Fjord, Lille Vildmose og den jyske vestkyst – trykt på kraftigt 250 g/m² kunstpapir i A4-format (30,5 × 20,3 cm), der giver væggen et roligt, nordisk udtryk måned for måned.
 </p>
 
 <!-- Købsknapper - Pris via shortcode -->
@@ -45,19 +45,19 @@ En hyldest til den rå, stille og uforfalskede natur i Jylland. Denne fotokalend
 <div class="product-highlights">
   <div class="highlight-item">
     <span class="highlight-icon">📜</span>
-    <span>Trykt på eksklusivt kunstpapir</span>
+    <span>250 g/m² kunstpapir (A4)</span>
+  </div>
+  <div class="highlight-item">
+    <span class="highlight-icon">📱</span>
+    <span>Betal nemt med MobilePay eller kort</span>
   </div>
   <div class="highlight-item">
     <span class="highlight-icon">🚚</span>
-    <span>Gratis fragt i Danmark</span>
+    <span>Gratis fragt (DK & EU)</span>
   </div>
   <div class="highlight-item">
-    <span class="highlight-icon">🛡️</span>
-    <span>Produceret på bestilling</span>
-  </div>
-  <div class="highlight-item">
-    <span class="highlight-icon">📅</span>
-    <span>5–10 dages levering</span>
+    <span class="highlight-icon">🎄</span>
+    <span>Bestil senest 13. dec. for levering inden jul</span>
   </div>
 </div>
 
@@ -190,26 +190,27 @@ body.light-mode .btn-primary {
 }
 </style>
 
-<h2>Den perfekte gave til naturmennesket</h2>
+<h2>En betænksom gave – eller et pusterum til din egen væg</h2>
 <p>
-Kender du en, der elsker at opholde sig under åben himmel – jægeren, lystfiskeren, vandreren eller sejleren? Kalenderen er en oplagt og betænksom gaveidé til dem, der sætter pris på årets gang, vejrets skiften og den rå danske natur. 
+Leder du efter en personlig julegave til sommerhuset, til én der holder af dansk natur og rolig indretning, eller til friluftsmennesket, der elsker at færdes ude i al slags vejr? Kalenderen er skabt som et lille kunsttryk, man har glæde af 365 dage i træk – uden store skemaer, der stjæler opmærksomheden fra billederne.
 </p>
 <p>
-Netop derfor har jeg lavet en særlig pris ved køb af to styk: Giv den ene væk som en unik gave til en naturelsker, og behold den anden selv.
+Netop derfor har jeg lavet en samlet pris ved køb af to stk. ({{< price "calendar2" >}} kr.): Giv den ene væk som en personlig julegave, og behold den anden til din egen væg.
 </p>
 
-<h2>Årets gang i den jyske natur</h2>
+<h2>Årets gang i den danske natur</h2>
 <p>Målet med billederne i denne kalender er at viderebringe stemningen ude fra naturen igennem et helt år, fanget på mange af mine absolutte yndlingssteder her i Jylland.</p>
-<p>Rejsen gennem året spænder bredt: Fra de stille, tågede morgener i Skjern Enge til den voldsomme naturkræft under en orkan i Hirtshals. Du vil opleve biderende sne og frost, fredfyldte aftener ved Mariagerfjord, farverige efterårsmorgener i Lille Vildmose, og det vidstrakte, næsten ørkenlignende landskab ved Råbjerg Mile nær Skagen.</p>
+<p>Rejsen gennem året spænder bredt: Fra de stille, tågede morgener i Skjern Enge til den voldsomme naturkræft under en orkan i Hirtshals. Du vil opleve biderende sne og frost, fredfyldte aftener ved Mariager Fjord, farverige efterårsmorgener i Lille Vildmose og det vidstrakte, næsten ørkenlignende landskab ved Råbjerg Mile nær Skagen.</p>
 
 <hr>
 
 <h2>Kvalitet og organisk udtryk</h2>
 <ul>
-  <li><strong>Eksklusivt kunstpapir:</strong> For at give billederne et smukt og næsten organisk udseende igennem hele året, bliver kalenderen printet på et kraftigt kunstpapir af meget høj kvalitet.</li>
-  <li><strong>Professionelt laboratorium:</strong> Trykket udføres på et professionelt fotolaboratorium, som sikrer dybe toner og en naturtro farvegengivelse uden generende genskin.</li>
-  <li><strong>Bæredygtig produktion:</strong> Kalenderen printes udelukkende på bestilling for at undgå overproduktion.</li>
-  <li><strong>Levering:</strong> Sendes trygt og godt emballeret direkte til din dør – og fragten er gratis.</li>
+  <li><strong>250 g/m² struktureret kunstpapir:</strong> Trykt på kraftigt, mat kunstpapir (op til 50 % genanvendt materiale), som giver billederne dybde uden generende genskin fra lamper og vinduer.</li>
+  <li><strong>Klassisk A4-format klar til ophæng:</strong> Måler 30,5 × 20,3 cm og er samlet med metalspiral og ophæng, så den er lige til at hænge op i stuen, på kontoret eller i sommerhuset.</li>
+  <li><strong>Skabt fra bunden af naturfotograf Allan Andersen:</strong> Alle tolv motiver er fotograferet af mig i den danske natur og trykkes først på bestilling for at undgå spild og overproduktion.</li>
+  <li><strong>Professionelt fotolaboratorium:</strong> Trykket udføres på et professionelt fotolaboratorium, som sikrer dybe toner og en naturtro farvegengivelse måned for måned.</li>
+  <li><strong>Levering:</strong> Sendes trygt og godt emballeret direkte til din dør – og fragten er gratis i Danmark og EU.</li>
 </ul>
 
 <!-- Mobil Sticky Købs-bjælke -->
