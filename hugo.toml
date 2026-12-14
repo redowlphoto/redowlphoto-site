@@ -1,5 +1,5 @@
 baseURL      = "https://redowlphoto.dk/"
-languageCode = "en"
+languageCode = "da"
 title        = "RedOwlPhoto"
 theme        = "blowfish"
 
@@ -51,7 +51,7 @@ disableKinds = []
   url  = "https://redowlphoto.dk/"
 
 [params]
-  description  = "Minimalist seascapes from Mariager Fjord, Als Odde and Øster Hurup."
+  description  = "Nordiske fine art-prints og kunsttryk fra Jylland & Mariager Fjord"
   defaultTheme = "auto"
 
   # Blowfish loader disse fra 'assets/css/...'
@@ -76,7 +76,7 @@ disableKinds = []
 # --- Topmenu ---
 [menu]
   [[menu.main]]
-    name    = "Works"
+    name    = "Galleri"
     pageRef = "works"
     weight  = 10
 
@@ -96,6 +96,6 @@ disableKinds = []
     weight  = 25
 
   [[menu.main]]
-    name    = "About & Contact"
-    pageRef = "about"
+    name    = "Om & Kontakt"
+    pageRef = "om"
     weight  = 100
