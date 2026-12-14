@@ -1,7 +1,8 @@
 ---
-title: Golden Hour
-slug: golden-hour
+title: Varme gyldne & røde toner
+slug: orange-reds
 ---
-Golden Hour is my series made in the brief window around sunrise and sunset, when light turns soft, warm, and sculpting. Here you’ll find minimalist scenes from Denmark — Mariager Fjord, the Kattegat coast, and Himmerland around Aalborg and Lille Vildmose — where fog, low sun, and gentle color transitions simplify the view.
 
-The series brings together landscape and wildlife in one calm palette. Explore related categories: [Wildlife](/categories/wildlife/) and [Sea & Fjord](/categories/sea-fjord/).
+Lav sol, glødende horisonter og dybe, varme nuancer giver landskabet en helt anden tyngde. Når lyset brydes gennem dis, skyer eller særlige himmelfænomener, opstår der en intensitet og dybde, som skiller sig tydeligt ud fra de mere kølige og dæmpede motiver.
+
+Her finder du motiver med varm glød og stærk stemning fra det jyske landskab og himlen over landsdelen – skabt til rum, hvor lyset må have karakter og varme.
