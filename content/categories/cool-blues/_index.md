@@ -1,5 +1,5 @@
 ---
-title: Cool Blues
+title: Kølige blå toner
 slug: cool-blues
 ---
 
