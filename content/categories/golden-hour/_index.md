@@ -1,8 +1,8 @@
 ---
-title: Varme gyldne & røde toner
-slug: orange-reds
+title: Gylden time
+slug: golden-hour
 ---
 
-Lav sol, glødende horisonter og dybe, varme nuancer giver landskabet en helt anden tyngde. Når lyset brydes gennem dis, skyer eller særlige himmelfænomener, opstår der en intensitet og dybde, som skiller sig tydeligt ud fra de mere kølige og dæmpede motiver.
+Den gyldne time kort efter solopgang og lige før solnedgang giver et lavt, blødt og retningsbestemt lys, som tegner konturer og struktur frem i landskabet. Dis, græs, vand og træer får en varm kant, mens skyggerne bliver længere og blødere.
 
-Her finder du motiver med varm glød og stærk stemning fra det jyske landskab og himlen over landsdelen – skabt til rum, hvor lyset må have karakter og varme.
+Motiverne i denne kategori er fanget i netop det korte lysvindue over det jyske landskab, hvor stemningen er varm, rolig og levende.
