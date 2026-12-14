@@ -1,22 +1,8 @@
 ---
-title: Personal
+title: Personligt
 slug: personal
 ---
 
-Not every photograph needs to be grand. These are walks, tests and quiet finds:
+Mere personlige og nære fotografier, der ligger tæt på hverdagen, egne oplevelser og motiver med en særlig egenværdi.
 
-a change in weather, a colour that won’t let go, a composition tried three
-
-different ways. I keep the camera light and the expectations lighter, using
-
-this space to explore approaches that may later grow into larger series—or
-
-simply remain as honest observations. Imperfections are welcome; the point is
-
-to stay curious.
-
-This series gathers small, personal notes from the shoreline—work in
-
-conversation with the finished photographs.
-
-And, they all feature me or my dog Trille
+Hvor landskabs- og printserierne ofte tænkes ind i en bredere rumlig og æstetisk sammenhæng, rummer denne kategori billeder med en mere personlig historie.
