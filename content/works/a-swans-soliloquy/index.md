@@ -1,6 +1,7 @@
 ---
 title: "A Swans Soliloquy"
 slug: "a-swans-soliloquy"
+layout: "single-v2"
 draft: false
 date: 2025-05-12
 description: "Kunsttryk af en knopsvane i det stille pastelfarvede forårslys på Mariager Fjord – nordisk minimalisme til din væg."
@@ -12,23 +13,22 @@ cover:
   alt: Mute swan gliding on pastel-colored water in spring light, Mariager Fjord, Denmark, photographed in May – by Allan Andersen / RedOwlPhoto.
 featured: false
 categories:
-  - sea-fjord
-  - warm-pastels
+- sea-fjord
+- warm-pastels
 tags:
-  - Allan Andersen
-  - RedOwlPhoto
-  - Mariager Fjord swan
-  - May Denmark photo
-  - Hadsund spring morning
-  - Als Odde seascape
-  - Øster Hurup nature photography
-  - Himmerland bird photo
-  - North Jutland travel photography
-  - Scandinavian fine art nature
-  - Nordic minimalist seascape
+- Allan Andersen
+- RedOwlPhoto
+- Mariager Fjord swan
+- May Denmark photo
+- Hadsund spring morning
+- Als Odde seascape
+- Øster Hurup nature photography
+- Himmerland bird photo
+- North Jutland travel photography
+- Scandinavian fine art nature
+- Nordic minimalist seascape
 ---
 
-<h1>A Swans Soliloquy</h1>
 <p class="intro">
 Stemningsfuldt kunsttryk af en knopsvane på det blikke vand i Mariager Fjord – fanget på en stille maj-aften, hvor forårslyset farvede fjorden i dæmpede pasteller.
 </p>
