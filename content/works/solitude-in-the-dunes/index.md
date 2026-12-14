@@ -1,61 +1,66 @@
 ---
-title: Solitude in the Dunes
+title: "Solitude in the Dunes"
+slug: "solitude-in-the-dunes"
+layout: "single-v2"
 draft: false
 date: 2025-08-20
-location: Raabjerg Mile, Skagen, Denmark
-caption: Solitude in the shifting sands of Råbjerg Mile, near Skagen in Denmark.
+description: "Minimalistisk kunsttryk fra Råbjerg Mile nær Skagen – en enlig skikkelse i det vidtstrakte klitlandskab under en skyet augusthimmel."
+location: "Råbjerg Mile, Skagen, Danmark"
+caption: "Enlig skikkelse i det vidtstrakte sandlandskab ved Råbjerg Mile nær Skagen (August)."
 cover:
-  alt: Minimalist landscape photograph of Råbjerg Mile sand dune near Skagen, Denmark, with a lone figure sitting in vast dunes under a cloudy sky.
   image: solitude-in-the-dunes.jpg
+  alt: Minimalistisk landskabsfotografi af Råbjerg Mile nær Skagen i Danmark med en enlig skikkelse siddende i de vidtstrakte sandklitter under en skyet himmel – af Allan Andersen / RedOwlPhoto.
 featured: true
 categories:
-  - dunes-sandscapes
-  - portfolio
+- dunes-sandscapes
+- portfolio
 tags:
-  - Råbjerg Mile
-  - Skagen
-  - Skagen dunes
-  - Denmark landscape photography
-  - Scandinavian minimalism
-  - Nordic fine art
-  - sand dunes Denmark
-  - North Jutland nature
-  - minimalist landscape photo
-  - travel Denmark nature
-  - RedOwlPhoto
+- Allan Andersen
+- RedOwlPhoto
+- Råbjerg Mile
+- Skagen
+- Skagen dunes
+- Denmark landscape photography
+- Scandinavian minimalism
+- Nordic fine art
+- sand dunes Denmark
+- North Jutland nature
+- minimalist landscape photo
+- travel Denmark nature
 ---
 
-A lone figure rests in the vast, shifting sands of **Råbjerg Mile**, near **Skagen in North Jutland**. Surrounded by open sky and soft dune formations, the scene reduces to its simplest elements — space, light, and silence.
+<p class="intro">
+En enlig skikkelse hviler i det vidtstrakte, skiftende sand ved <strong>Råbjerg Mile</strong> nær <strong>Skagen i Nordjylland</strong>. Omgivet af åben himmel og bløde klitformationer reduceres scenen til sine allermest enkle elementer – rum, lys og stilhed.
+</p>
 
-Captured on a calm August day, the image reflects the unique scale of this landscape. The human presence becomes almost incidental, absorbed into the rhythm of sand and horizon.
+{{< print-buy >}}
 
-Råbjerg Mile is often described as Denmark’s closest thing to a desert — a place where movement is constant, yet the experience feels completely still.
+<h2>Øjeblikket</h2>
+<p>Fotograferet på en rolig augustdag indfanger billedet den helt særlige skala i dette landskab. Den menneskelige tilstedeværelse bliver næsten tilfældig – opslugt af sandets og horisontens rytme.</p>
+<p>Råbjerg Mile beskrives ofte som det tætteste, Danmark kommer på en ørken – et sted, hvor bevægelsen er konstant, men oplevelsen føles fuldstændig stille.</p>
 
----
+<h2>Om Råbjerg Mile og Skagen</h2>
+<p><strong>Råbjerg Mile</strong> er Nordeuropas største vandreklit og ligger lige syd for <strong>Skagen</strong> på toppen af Danmark. Hvert år flytter milen sig adskillige meter mod øst og omformer langsomt landskabet.</p>
+<p>Området er især kendt for:</p>
+<ul>
+  <li>Vidtstrakte, åbne klitformationer</li>
+  <li>Kraftige vinde, der konstant former terrænet</li>
+  <li>En sjælden fornemmelse af skala og vidde i den danske natur</li>
+</ul>
+<p>Tæt på Råbjerg Mile ligger <strong>Skagen</strong>, som er kendt for sit særlige lys, sine brede strande og mødet mellem Vesterhavet og Kattegat. Mens Skagen ofte tiltrækker besøgende til kysten og de historiske seværdigheder, byder steder som Råbjerg Mile på en mere stille og minimalistisk oplevelse af det samme landskab – især uden for myldretiden, hvor klitterne vender tilbage til stilheden.</p>
 
-## About Råbjerg Mile and Skagen
+<hr>
 
-**Råbjerg Mile** is the largest migrating sand dune in Northern Europe, located just south of **Skagen** at the northern tip of Denmark. Each year, the dune moves several meters eastward, slowly reshaping the landscape.
+<h2>Kvalitet og print</h2>
+<ul>
+  <li><strong>Museumskvalitet:</strong> Printet på kraftigt Hahnemühle fine art papir med 100+ års farveholdbarhed.</li>
+  <li><strong>Præcision:</strong> Blød toneovergang og høj detaljegrad, der bevarer sandets fine strukturer, de bløde skygger og himlens nuancer.</li>
+  <li><strong>Fremstilling:</strong> Produceret på bestilling hos professionelt fotolaboratorium for optimal farve- og tonedybde.</li>
+  <li><strong>Levering:</strong> Sælges som uindrammet kunsttryk, pakket forsvarligt og afstivet mod stød under transporten.</li>
+</ul>
 
-The area is known for:
-- vast open dune formations  
-- strong winds shaping the terrain  
-- a rare sense of scale in Danish nature  
+<hr>
 
-Close to Råbjerg Mile lies **Skagen**, one of Denmark’s most iconic destinations, known for its coastal light, wide beaches, and the meeting of the North Sea and the Kattegat.
-
-While Skagen often draws visitors to its coastline and historic sites, places like Råbjerg Mile offer a quieter, more minimal experience of the same landscape.
-
----
-
-## Explore more
-
-- Dunes & sandscapes → [/categories/dunes-sandscapes/](/categories/dunes-sandscapes/)  
-- See all works from North Jutland → [/tags/Skagen/](/tags/Skagen/)  
-- Curated and award-winning works → [/categories/curated-picks/](/categories/curated-picks/)
-
----
-
-If you are visiting **Skagen**, Råbjerg Mile is one of the most unique natural locations in Denmark — especially outside peak hours, where the landscape returns to silence.
-
-<!--more-->
+<h2>Skræddersyede løsninger & Indramning</h2>
+<p>Billedet sælges standard uden ramme, men ønsker du rådgivning om valg af den helt rigtige ramme, trætype eller passepartout, der fremhæver sandets og himlens afdæmpede nuancer i din stue? Eller har du brug for specialstørrelser og akustikprint?</p>
+<a href="mailto:hello@redowlphoto.dk?subject=Foresp%C3%B8rgsel%20p%C3%A5%20ramme%20eller%20specialst%C3%B8rrelse%20-%20Solitude%20in%20the%20Dunes" class="btn-primary" style="display: block; text-align: center; padding: 16px;">Kontakt mig vedr. ramme eller tilbud</a>
