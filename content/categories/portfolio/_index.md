@@ -1,11 +1,8 @@
 ---
-title: Portfolio
+title: Udvalgt portfolio
 slug: portfolio
 ---
-## Portfolio – Nordic Light & Stillness  
 
-A curated selection of fine art photographs by Allan Andersen.  
-Exploring quiet moments, balanced horizons, and the gentle tones of Scandinavian nature.  
+Et samlet udvalg af værker, der repræsenterer kernen i mit fotografiske udtryk: nordisk ro, enkle kompositioner, gennemarbejdet lys og motiver med en tydelig atmosfære.
 
-Captured around Mariager Fjord, Øster Hurup, and the rest of Denmark.  
-For licensing or fine art collaborations, contact: [redowlphotodk@gmail.com](mailto:redowlphotodk@gmail.com)
+Her er samlet fotografier på tværs af mine serier – fra stille fjord- og kystlandskaber til udvalgte motiver fra Jylland, som viser helheden i mit arbejde som fotograf.
