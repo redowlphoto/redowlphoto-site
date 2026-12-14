@@ -1,52 +1,55 @@
 ---
-title: Golden Dawn 2
+title: "Golden Dawn 2"
+slug: "golden-dawn-2"
+layout: "single-v2"
 draft: false
 date: 2025-08-13
-location: Als Odde, Mariager Fjord – Hadsund, Himmerland, North Jutland, Denmark
-caption: >-
-  An August sunrise at Als Odde. A small boat heads out across the calm water of
-  Mariager Fjord, surrounded by golden light and the quiet rhythm of the
-  morning.
-
-  <br>
-
-  This photograph is part of my **Mariagerfjord 2026 Calendar** for August
-
-  <br>
-
-  👉 <a href="http://redowlphoto.dk/calendar2026" style="text-decoration:underline;">Order it here</a>
+description: "Gyldent kunsttryk fra Als Odde ved Mariager Fjord – augustsolopgang med gyldent morgenlys og en lille båd på det blikke fjordvand."
+location: "Als Odde, Mariager Fjord – Hadsund, Himmerland, Nordjylland, Danmark"
+caption: "Gylden augustsolopgang og en lille båd på det blikke vand ved Als Odde, Mariager Fjord (August)."
 cover:
-  alt: Boat leaving shore on calm August sunrise at Als Odde, Mariager Fjord,
-    Denmark, with golden light over the water – by RedOwlPhoto.
   image: golden-dawn-2.jpg
+  alt: Lille båd sejler ud fra kysten ved en rolig augustsolopgang ved Als Odde, Mariager Fjord i Danmark med gyldent lys over vandet – af Allan Andersen / RedOwlPhoto.
 featured: true
 categories:
-  - sea-fjord
-  - golden-hour
+- sea-fjord
+- golden-hour
 tags:
-  - RedOwlPhoto
-  - Als Odde sunrise
-  - Mariager Fjord August morning
-  - Hadsund golden light
-  - Øster Hurup coastal scene
-  - Himmerland summer photography
-  - North Jutland travel photo
-  - Danish boat at sunrise
-  - Scandinavian fine art seascape
-  - Nordic coast Denmark
+- Allan Andersen
+- RedOwlPhoto
+- Als Odde sunrise
+- Mariager Fjord August morning
+- Hadsund golden light
+- Øster Hurup coastal scene
+- Himmerland summer photography
+- North Jutland travel photo
+- Danish boat at sunrise
+- Scandinavian fine art seascape
+- Nordic coast Denmark
 ---
-An August sunrise at Als Odde on the Kattegat coast, where a small boat leaves the shore and glides across the calm water of Mariager Fjord.
 
-The golden morning light reflects over Hadsund’s coastal horizon, capturing both the stillness of the fjord and the timeless rhythm of summer life in Himmerland.
+<p class="intro">
+Gyldent kunsttryk fra Als Odde ved Kattegat – fanget en augustmorgen, hvor en lille båd sejler ud fra kysten og glider roligt hen over det blikke vand i Mariager Fjord.
+</p>
 
-This scene highlights the meeting of human activity and Nordic nature in North Jutland.
+{{< print-buy >}}
 
-See more works in my [Sea & Fjord collection](https://redowlphoto.dk/categories/sea-fjord/?utm_source=chatgpt.com).
+<h2>Hvorfor dette motiv?</h2>
+<p>Det gyldne morgenlys spejler sig over horisonten ved Hadsund og indfanger både fjordens stilhed og den tidløse rytme i sommerlivet langs Himmerlands kyst.</p>
+<p>Motivet fremhæver mødet mellem menneskelig aktivitet og den nordiske natur i Nordjylland – skabt til at bringe varme, ro og morgenstemning ind i rummet.</p>
 
-For a selection of works awarded in international competitions or curated by galleries for exhibitions and sales, you can also visit my [Curated Picks](https://redowlphoto.dk/categories/curated-picks/?utm_source=chatgpt.com).
+<hr>
 
-If you are planning a visit, read more about [Mariager Fjord at Visit Himmerland](https://www.visithimmerland.dk/himmerland/planlaeg-din-tur/mariager-fjord-gdk1098491?utm_source=chatgpt.com)
+<h2>Kvalitet og print</h2>
+<ul>
+  <li><strong>Museumskvalitet:</strong> Printet på kraftigt Hahnemühle fine art papir med 100+ års farveholdbarhed.</li>
+  <li><strong>Præcision:</strong> Blød toneovergang og høj detaljegrad, der bevarer morgenlysets varme guldtoner og de bløde spejlinger i fjordvandet.</li>
+  <li><strong>Fremstilling:</strong> Produceret på bestilling hos professionelt fotolaboratorium for optimal farvegengivelse.</li>
+  <li><strong>Levering:</strong> Sælges som uindrammet kunsttryk, pakket forsvarligt og afstivet mod stød under transporten.</li>
+</ul>
 
-or explore the region at [Visit Himmerland](https://www.visithimmerland.dk?utm_source=chatgpt.com).
+<hr>
 
-<!--more-->
+<h2>Skræddersyede løsninger & Indramning</h2>
+<p>Billedet sælges standard uden ramme, men ønsker du rådgivning om valg af den helt rigtige ramme, trætype eller passepartout, der fremhæver de gyldne nuancer i din stue? Eller har du brug for specialstørrelser og akustikprint?</p>
+<a href="mailto:hello@redowlphoto.dk?subject=Foresp%C3%B8rgsel%20p%C3%A5%20ramme%20eller%20specialst%C3%B8rrelse%20-%20Golden%20Dawn%202" class="btn-primary" style="display: block; text-align: center; padding: 16px;">Kontakt mig vedr. ramme eller tilbud</a>
