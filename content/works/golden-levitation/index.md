@@ -1,92 +1,80 @@
 ---
-title: Golden Levitation
+title: "Golden Levitation"
+slug: "golden-levitation"
+layout: "single-v2"
 draft: false
 date: 2025-09-25
-location: Lille Vildmose, Himmerland, Nordjylland, Denmark
-caption: >-
-  A red deer stag appears to float above the marsh in golden hour fog at Lille
-  Vildmose, Himmerland – lifted by the first light near Aalborg.
+description: "Minimalistisk kunsttryk fra Lille Vildmose – en kronhjort i gylden morgentåge ved solopgang i Himmerland."
+location: "Lille Vildmose, Himmerland, Nordjylland, Danmark"
+caption: "Kronhjort i gylden morgentåge ved Lille Vildmose, Himmerland (September)."
 cover:
   image: golden-levitation-lille-vildmose.jpg
-  alt: Red deer stag in golden mist at sunrise in Lille Vildmose, Denmark – minimalist wildlife photography with fog and soft light
+  alt: Kronhjort i gylden morgentåge ved solopgang i Lille Vildmose, Danmark – minimalistisk natur- og dyrefotografi med tåge og blødt lys af Allan Andersen / RedOwlPhoto.
 featured: false
 categories:
-  - golden-hour
-  - portfolio
-  - wildlife
+- golden-hour
+- portfolio
+- wildlife
 tags:
-  - Lille Vildmose
-  - wildlife photography Denmark
-  - kronhjort
-  - red deer Denmark
-  - Himmerland
-  - Aalborg nature
-  - Danish nature reserve
-  - misty sunrise
-  - golden hour
-  - minimalism
-  - Nordic wildlife
-  - RedOwlPhoto
-  - fine art photography
-  - minimalist wall art
-
-print_url: "/prints/golden-levitation"
+- Allan Andersen
+- RedOwlPhoto
+- Lille Vildmose
+- wildlife photography Denmark
+- kronhjort
+- red deer Denmark
+- Himmerland
+- Aalborg nature
+- Danish nature reserve
+- misty sunrise
+- golden hour
+- minimalism
+- Nordic wildlife
+- fine art photography
+- minimalist wall art
 ---
 
-A red deer stag steps through the marsh as if weightless — the **golden hour fog at Lille Vildmose** lifts from the ground and turns the first light into a veil. With distance reduced to tone and silhouette, the animal seems to **levitate**.
+<p class="intro">
+En kronhjort træder gennem mosen, som var den vægtløs – morgentågen i Lille Vildmose løfter sig fra jorden i den gyldne time og forvandler dagens første lys til et slør. Med afstanden reduceret til tone og silhuet ser dyret ud til at svæve.
+</p>
 
-Captured in one of Denmark’s most atmospheric landscapes, **Lille Vildmose in Himmerland**, this moment reflects the quiet simplicity that defines Nordic wildlife photography. The combination of fog, low sun, and open terrain creates a rare stillness — where movement dissolves into light.
+{{< print-buy >}}
 
-This photograph was selected as *Photo of the Day* on **One Eyeland**, and has received **international jury diplomas in FIAP-recognized competitions**.
+<h2>Øjeblikket</h2>
+<p>Fotograferet i et af Danmarks mest stemningsfulde landskaber, <strong>Lille Vildmose i Himmerland</strong>, indfanger dette øjeblik den stille enkelhed, der kendetegner nordisk natur- og dyrefotografi. Kombinationen af tåge, lav morgensol og åbent terræn skaber en sjælden ro – hvor bevægelse opløses i lys.</p>
 
-[View on Instagram](https://www.instagram.com/p/DPT1-8qkpkO/?img_index=1)
+<h2>Om Lille Vildmose</h2>
+<p><strong>Lille Vildmose</strong> er et af Danmarks største fredede naturområder og ligger syd for <strong>Aalborg</strong> i <strong>Himmerland</strong>. Området er kendt for sine vidtstrakte højmoser, sit rige dyreliv og det evigt skiftende lys, som tiltrækker både naturelskere og fotografer året rundt.</p>
+<p>Området er især kendt for:</p>
+<ul>
+  <li>Tågede solopgange over det åbne moselandskab</li>
+  <li>Stærk årstidsbestemt atmosfære</li>
+  <li>Minimalistiske kompositioner formet af dis og afstand</li>
+</ul>
+<p>Mosen huser også en bestand af <strong>elge</strong>, som tiltrækker mange besøgende. Mens elgene ofte løber med opmærksomheden, afslører mere stille øjeblikke som dette – hvor kronvildtet bevæger sig lydløst gennem tågen – en mere afdæmpet og poetisk side af Lille Vildmose. Besøger du området, giver tidlig morgen og sen aften de bedste muligheder for at opleve den særlige stemning og dyrelivet.</p>
 
----
+<h2>Anerkendelse og priser</h2>
+<p>Værket er blevet hædret i flere internationale fotokonkurrencer anerkendt af FIAP:</p>
+<ul>
+  <li><strong>Photo of the Day</strong> – <em>One Eyeland</em></li>
+  <li><strong>AFI Diploma</strong> – <em>75th Iberic Trofeu Pell International Photo Circuit (Magenta Salon), Spanien</em></li>
+  <li><strong>FIAP Acceptance &amp; Diploma Mention</strong> – <em>13th MIROC Digital Circuit 2026 (Serbien &amp; Norge)</em></li>
+</ul>
 
-## About Lille Vildmose
+<hr>
 
-**Lille Vildmose** is one of the largest protected nature areas in Denmark, located south of **Aalborg** in **Himmerland**. Known for its vast bog landscapes, rich wildlife, and ever-changing light, it attracts both nature lovers and photographers throughout the year.
+<h2>Kvalitet og print</h2>
+<ul>
+  <li><strong>Museumskvalitet:</strong> Printet på kraftigt Hahnemühle fine art papir med 100+ års farveholdbarhed.</li>
+  <li><strong>Præcision:</strong> Blød toneovergang og høj detaljegrad, der bevarer morgentågens gyldne nuancer og kronhjortens silhuet.</li>
+  <li><strong>Fremstilling:</strong> Produceret på bestilling hos professionelt fotolaboratorium for optimal farvegengivelse.</li>
+  <li><strong>Levering:</strong> Sælges som uindrammet kunsttryk, pakket forsvarligt og afstivet mod stød under transporten.</li>
+</ul>
 
-The area is especially known for:
-- misty sunrises over open marshland  
-- strong seasonal atmosphere  
-- minimalistic compositions shaped by fog and distance  
+<hr>
 
-It is also home to a population of **elk**, which draw many visitors. While elk are often the main attraction, quieter moments like this — with red deer moving silently through the fog — reveal a more subtle side of Lille Vildmose.
-
----
-
-## Recognition
-
-This work has been recognized in multiple international photography circuits:
-
-- **Photo of the Day** – *One Eyeland*
-- **AFI Diploma** – *75th Iberic Trofeu Pell International Photo Circuit (Magenta Salon), Spain*  
-- **FIAP Acceptance & Diploma Mention** – *13th MIROC Digital Circuit 2026 (Serbia & Norway)*  
-
-These recognitions are part of FIAP-associated competitions, where works are judged by international panels.
-
----
-
-## Explore more
-
-- [Wildlife photography](/categories/wildlife/)  
-- [Golden hour series](/categories/golden-hour/)  
-- [More from Lille Vildmose](/tags/Lille%20Vildmose/)
-
----
-
-## Prints
-
-This photograph is available as a museum-quality fine art print, perfect for bringing a sense of calm and Nordic minimalism into modern interiors:
-
-👉 [View print options and pricing](/prints/golden-levitation/)
-
----
-
-<!--more-->
-
-If you are visiting **Lille Vildmose**, early morning and late evening offer the best chances to experience its unique atmosphere and wildlife.
+<h2>Skræddersyede løsninger & Indramning</h2>
+<p>Billedet sælges standard uden ramme, men ønsker du rådgivning om valg af den helt rigtige ramme, trætype eller passepartout, der fremhæver de gyldne nuancer i din stue? Eller har du brug for specialstørrelser og akustikprint?</p>
+<a href="mailto:hello@redowlphoto.dk?subject=Foresp%C3%B8rgsel%20p%C3%A5%20ramme%20eller%20specialst%C3%B8rrelse%20-%20Golden%20Levitation" class="btn-primary" style="display: block; text-align: center; padding: 16px;">Kontakt mig vedr. ramme eller tilbud</a>
 
 <!-- SCHEMA START -->
 
@@ -96,6 +84,7 @@ If you are visiting **Lille Vildmose**, early morning and late evening offer the
   "@type": "VisualArtwork",
   "@id": "https://redowlphoto.dk/works/golden-levitation/#artwork",
   "name": "Golden Levitation",
+  "inLanguage": "da",
   "creator": {
     "@type": "Person",
     "@id": "https://redowlphoto.dk/#person"
@@ -108,7 +97,7 @@ If you are visiting **Lille Vildmose**, early morning and late evening offer the
     "Wildlife Photography",
     "Landscape Photography"
   ],
-  "description": "Minimalist wildlife photograph of a red deer stag appearing to float in the golden hour fog at Lille Vildmose, Denmark.",
+  "description": "Minimalistisk natur- og dyrefotografi af en kronhjort, der ser ud til at svæve i den gyldne morgentåge i Lille Vildmose, Danmark.",
   "image": {
     "@type": "ImageObject",
     "contentUrl": "https://redowlphoto.dk/works/golden-levitation/golden-levitation-lille-vildmose.jpg",
@@ -121,16 +110,18 @@ If you are visiting **Lille Vildmose**, early morning and late evening offer the
   "dateCreated": "2025-09",
   "contentLocation": {
     "@type": "Place",
-    "name": "Lille Vildmose, Himmerland, Nordjylland, Denmark"
+    "name": "Lille Vildmose, Himmerland, Nordjylland, Danmark"
   },
   "keywords": [
+    "Allan Andersen",
+    "RedOwlPhoto",
     "Golden Levitation",
     "Lille Vildmose",
     "kronhjort",
     "red deer",
     "Himmerland",
-    "Denmark",
-    "minimalism",
+    "Danmark",
+    "minimalisme",
     "fine art photography",
     "golden hour"
   ],
