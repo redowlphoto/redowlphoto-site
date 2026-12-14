@@ -1,59 +1,59 @@
 ---
-title: Chromatic Stillness
+title: "Chromatic Stillness"
+slug: "chromatic-stillness"
+layout: "single-v2"
 draft: false
 date: 2025-03-31
-location: Als Odde, Mariager Fjord – Himmerland, North Jutland, Denmark
-caption: >-
-  Pastel colors settle over Mariager Fjord at Als Odde on a quiet evening.
-  Wooden poles rise from the water as soft reflections spread across the fjord –
-  a brief moment of color magic where calm and minimalism meet.
-
-  <br>
-
-  This photograph is part of my **Mariagerfjord 2026 Calendar** for April  
-
-  <br>
-
-  👉 <a href="http://redowlphoto.dk/calendar2026" style="text-decoration:underline;">Order it here</a>
+description: "Minimalistisk kunsttryk fra Als Odde ved Mariager Fjord – pastelfarvet solnedgang og træpæle spejlet i det blikke fjordvand."
+location: "Als Odde, Mariager Fjord – Himmerland, Nordjylland, Danmark"
+caption: "Pastelfarvet solnedgang og træpæle i det blikke vand ved Als Odde, Mariager Fjord (Marts)."
 cover:
   image: chromatic-stillness.jpg
-  alt: Minimalist seascape photograph of Mariager Fjord at Als Odde, Denmark,
-    captured at pastel sunset with wooden poles reflected in calm water –
-    Scandinavian fine art by RedOwlPhoto.
+  alt: Minimalistisk kystfotografi fra Mariager Fjord ved Als Odde i Danmark ved pastelfarvet solnedgang med træpæle spejlet i det blikke vand – af Allan Andersen / RedOwlPhoto.
 featured: true
 categories:
-  - warm-pastels
-  - sea-fjord
-  - curated-picks
-  - portfolio
+- warm-pastels
+- sea-fjord
+- curated-picks
+- portfolio
 tags:
-  - RedOwlPhoto
-  - Mariager Fjord sunset
-  - Als Odde seascape
-  - Hadsund evening photo
-  - Øster Hurup coastal art
-  - Himmerland Denmark landscape
-  - North Jutland fine art
-  - Scandinavian minimalist photography
-  - pastel sky Denmark
-  - Nordic seascape art
-  - Denmark pastel sunset photo
-  - Mariager Fjord art print
+- Allan Andersen
+- RedOwlPhoto
+- Mariager Fjord sunset
+- Als Odde seascape
+- Hadsund evening photo
+- Øster Hurup coastal art
+- Himmerland Denmark landscape
+- North Jutland fine art
+- Scandinavian minimalist photography
+- pastel sky Denmark
+- Nordic seascape art
+- Denmark pastel sunset photo
+- Mariager Fjord art print
 ---
-Pastel sunset colors settle over Mariager Fjord on a quiet March evening at Als Odde, North Jutland.  
 
-The wooden poles rising from the water reflect in the calm fjord, creating a meditative stillness – a minimalist seascape where nature, light, and silence meet.  
+<p class="intro">
+Minimalistisk kunsttryk fra Als Odde ved Mariager Fjord – fanget en stille martsaften, hvor solnedgangens pastelfarver lægger sig over fjorden, og de gamle træpæle spejler sig i det blikke vand.
+</p>
 
-This photograph captures the timeless atmosphere of the Himmerland coast, part of Denmark’s east coast, where Mariager Fjord, Als Odde, and nearby Hadsund shape the Nordic landscape.  
+{{< print-buy >}}
 
-It is available as a **Mariager Fjord art print**, combining pastel sky tones with Scandinavian minimalist fine art photography.  
+<h2>Hvorfor dette motiv?</h2>
+<p>De enlige træpæle, der rejser sig fra det rolige fjordvand ved Als Odde, skaber en meditativ stilhed – et minimalistisk kystlandskab, hvor natur, lys og ro mødes i et kort øjeblik af farvemagi.</p>
+<p>Fotografiet indfanger den tidløse stemning langs Himmerlands østkyst, hvor Mariager Fjord, Als Odde og området omkring Hadsund former det nordiske landskab – skabt til at bringe dæmpede pasteller og visuel ro ind i rummet.</p>
 
-See more works in my [Sea & Fjord collection](https://redowlphoto.dk/categories/sea-fjord/)  
-and the [Warm Pastels series](https://redowlphoto.dk/categories/warm-pastels/).  
+<hr>
 
-For a selection of works awarded in international competitions or curated by galleries for exhibitions and sales, you can also visit my [Curated Picks](https://redowlphoto.dk/categories/curated-picks/).  
+<h2>Kvalitet og print</h2>
+<ul>
+  <li><strong>Museumskvalitet:</strong> Printet på kraftigt Hahnemühle fine art papir med 100+ års farveholdbarhed.</li>
+  <li><strong>Præcision:</strong> Blød toneovergang og høj detaljegrad, der bevarer himlens og vandets sarte pastelfarver samt kontrasten mod de mørke træpæle.</li>
+  <li><strong>Fremstilling:</strong> Produceret på bestilling hos professionelt fotolaboratorium for optimal farvegengivelse.</li>
+  <li><strong>Levering:</strong> Sælges som uindrammet kunsttryk, pakket forsvarligt og afstivet mod stød under transporten.</li>
+</ul>
 
-If you are planning a visit, read more about [Mariager Fjord at Visit Himmerland](https://www.visithimmerland.dk/himmerland/planlaeg-din-tur/mariager-fjord-gdk1098491)  
-or explore the region at [Visit Himmerland](https://www.visithimmerland.dk).  
+<hr>
 
-<!--more-->
+<h2>Skræddersyede løsninger & Indramning</h2>
+<p>Billedet sælges standard uden ramme, men ønsker du rådgivning om valg af den helt rigtige ramme, trætype eller passepartout, der fremhæver de bløde pastelfarver i din stue? Eller har du brug for specialstørrelser og akustikprint?</p>
+<a href="mailto:hello@redowlphoto.dk?subject=Foresp%C3%B8rgsel%20p%C3%A5%20ramme%20eller%20specialst%C3%B8rrelse%20-%20Chromatic%20Stillness" class="btn-primary" style="display: block; text-align: center; padding: 16px;">Kontakt mig vedr. ramme eller tilbud</a>
