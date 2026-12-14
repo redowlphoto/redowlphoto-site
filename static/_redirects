@@ -30,3 +30,6 @@
 /prints/kalendar-2027 /prints/kalender-2027/
 /facebook https://www.facebook.com/profile.php?id=61589851628361
 /instagram https://www.instagram.com/redowlphoto/
+/prints/buy-30x20/*   https://buy.stripe.com/DIT_30X20_LINK?client_reference_id=:splat   302
+/prints/buy-70x50/*   https://buy.stripe.com/DIT_70X50_LINK?client_reference_id=:splat   302
+/prints/buy-100x70/*  https://buy.stripe.com/DIT_100X70_LINK?client_reference_id=:splat  302
