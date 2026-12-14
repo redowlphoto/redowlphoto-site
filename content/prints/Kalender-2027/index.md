@@ -1,5 +1,7 @@
 ---
 title: "Kalender 2027 - Naturstemninger fra Jylland"
+slug: "kalender-2027"
+layout: "single-v2"
 draft: false
 showDate: false
 image: "/uploads/calendar-2027/kalender-2027-00-forside.jpg"
