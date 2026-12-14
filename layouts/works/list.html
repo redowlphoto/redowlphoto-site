@@ -1,20 +1,24 @@
-{{ define "main" }}
-
 <div class="ro-wrap">
-  <h1 class="ro-h1">Works</h1>
+  <h1 class="ro-h1">Galleri</h1>
   <p class="ro-sub">Klik på et billede for at se flere</p>
 
   {{ $cats := site.Taxonomies.categories | default (dict) }}
 
   {{/* Venlige labels til faste kategorier (nøgler = slug) */}}
   {{ $pretty := dict
-      "cool-blues"        "Cool Blues"
-      "warm-pastels"      "Warm Pastels"
-      "orange-reds"       "Orange & Reds"
-      "sea-fjord"         "Sea & Fjord"
-      "dunes-sandscapes"  "Dunes & Sandscapes"
-      "curated-picks"     "Curated Picks"
-      "personal"          "Personal"
+      "cool-blues"         "Kølige blå toner"
+      "warm-pastels"       "Varme pasteller"
+      "orange-reds"        "Varme gyldne & røde toner"
+      "sea-fjord"          "Kyst & fjord"
+      "dunes-sandscapes"   "Klitter & kystlandskaber"
+      "golden-hour"        "Gylden time"
+      "portfolio"          "Udvalgt portfolio"
+      "wildlife"           "Dyreliv"
+      "calendar-2026"      "Kalender 2026"
+      "calendar-2027"      "Kalender 2027"
+      "curated-picks"      "Udvalgte motiver"
+      "personal"           "Personligt"
+      "sort-hvid"          "Sort-Hvid"
   }}
 
   <div class="ro-grid">
