@@ -1,151 +1,120 @@
 ---
-title: Echoes in Pastel Waters - Minimalist Nordic Seascape Fine Art Photography
+title: "Echoes in Pastel Waters"
+slug: "echoes-in-pastel-waters"
+layout: "single-v2"
 draft: false
 date: 2026-06-03
-location: Als Odde, Mariagerfjord, Denmark
-caption: >-
-  A quiet evening at Als Odde, where the water barely moved and the old wooden
-  poles stood like echoes from another time.
-
-  The soft pastel tones and still surface created a sense of calm that felt almost unreal – a moment where everything slowed down.
-
-  This image is part of my ongoing work with minimalist Nordic landscapes, focusing on light, balance and silence.
-
-  Available as fine art print. This work is also recognized as a Scandinavian monthly winner in the CEWE Photo Award.
+description: "Minimalistisk kystkunsttryk fra Als Odde ved Mariager Fjord – gamle træpæle i blikt, pastelfarvet vand i en rolig nordisk komposition."
+location: "Als Odde, Mariager Fjord, Danmark"
+caption: "Gamle træpæle i blikt, pastelfarvet vand ved Als Odde, Mariager Fjord (Juni)."
 cover:
   image: echoes_in_pastel_waters.jpg
-  alt: Minimalist seascape with wooden poles in still pastel water at Als Odde, Denmark
+  alt: Minimalistisk kystfotografi med træpæle i blikt, pastelfarvet vand ved Als Odde i Mariager Fjord – af Allan Andersen / RedOwlPhoto.
 featured: true
 categories:
-  - curated-picks
-  - warm-pastels
+- curated-picks
+- warm-pastels
 tags:
-  - minimalism
-  - nordic landscape
-  - seascape
-  - pastel colors
-  - long exposure
-  - denmark
-  - als odde
-  - mariagerfjord
-  - fine art photography
-  - calm water
-  - minimalist photography
-  - coastal landscape
-  - redowlphoto
-  - allan andersen
-print_url: /prints/echoes-in-pastel-waters
+- Allan Andersen
+- RedOwlPhoto
+- minimalism
+- nordic landscape
+- seascape
+- pastel colors
+- long exposure
+- denmark
+- als odde
+- mariagerfjord
+- fine art photography
+- calm water
+- minimalist photography
+- coastal landscape
 ---
 
-<!--more-->
+<p class="intro">
+Dette kunsttryk indfanger et sjældent øjeblik af fuldstændig stilhed ved Als Odde, hvor hav og himmel smeltede sammen i bløde pastelfarver. De gamle træpæle står tilbage som stille spor fra en anden tid i fuld balance mellem struktur og ro – et øjeblik, hvor al bevægelse forsvandt, og kun lys, spejling og rum stod tilbage.
+</p>
 
-**Minimalist seascape fine art photography from Denmark**
-
-This fine art photograph captures a rare moment of complete stillness at Als Odde,
-where the sea and sky dissolved into soft pastel tones.
-
-The old wooden poles remain as quiet traces of the past, standing in perfect balance
-between structure and silence.
-
-In this scene, movement disappears.
-
-Only light, reflection, and space remain.
-
-Available as a fine art print.
+{{< print-buy >}}
 
 <div class="cewe-feature">
   <p>
-    This photograph was selected as a Scandinavian monthly winner in the CEWE Photo Award 2027 and is featured in an official interview about the story behind the image.
+    <strong>🏆 Skandinavisk månedsvinder – CEWE Photo Award</strong><br>
+    Dette fotografi blev udvalgt som skandinavisk månedsvinder i CEWE Photo Award og er portrætteret i et officielt interview om historien bag billedet.
   </p>
-  <a href="https://www.cewe.dk/inspiration/interview-allan-andersen.html" target="_blank" class="cewe-link">
-    Read the full interview on CEWE →
+  <a href="https://www.cewe.dk/inspiration/interview-allan-andersen.html" target="_blank" rel="noopener noreferrer" class="cewe-link">
+    Læs hele interviewet hos CEWE →
   </a>
 </div>
 
----
+<h2>Øjeblikket</h2>
+<p>Fotograferet ved <strong>Als Odde</strong> i <strong>Mariager Fjord</strong> indfanger billedet et af de mest kendetegnende elementer i det nordiske kystlandskab: stilhed.</p>
+<p>Med næsten ingen vind og en helt spejlblank vandoverflade blev fjorden forvandlet til et spejl, der reducerede scenen til dens allermest essentielle former. Kompositionen er bygget op omkring <strong>negativt rum, gentagelse og balance</strong> – grundlæggende principper i minimalistisk fine art-fotografi.</p>
 
-## The Moment
+<h2>Kunstnerisk tilgang</h2>
+<p>Værket er en del af en løbende udforskning af:</p>
+<ul>
+  <li>Minimalistiske kystlandskaber</li>
+  <li>Pastelfarvede farvepaletter</li>
+  <li>Lang eksponering og blikt vand</li>
+  <li>Stilhed som visuelt element</li>
+</ul>
+<p>I stedet for blot at dokumentere et sted er intentionen at forenkle det – at fjerne støj og forstyrrelser og kun efterlade det væsentlige.</p>
 
-Captured at **Als Odde** in **Mariagerfjord, Denmark**, this image reflects a defining element of Nordic coastal landscapes:
+<h2>Lokation</h2>
+<p>Fotografiet er taget ved <strong>Als Odde</strong>, hvor <strong>Mariager Fjord møder Kattegat</strong> på den jyske østkyst. Området er kendt for sit lave vand, det skiftende lys og de rolige atmosfæriske forhold – ideelt til minimalistisk kystfotografi.</p>
 
-Stillness.
+<hr>
 
-With almost no wind and a perfectly calm surface, the water transformed into a mirror,
-reducing the scene to its most essential elements.
+<h2>Kvalitet og print</h2>
+<ul>
+  <li><strong>Museumskvalitet:</strong> Printet på kraftigt Hahnemühle fine art papir med 100+ års farveholdbarhed.</li>
+  <li><strong>Præcision:</strong> Blød toneovergang og høj detaljegrad, der bevarer vandets sarte pastelfarver og de fine spejlinger omkring træpælene.</li>
+  <li><strong>Fremstilling:</strong> Produceret på bestilling hos professionelt fotolaboratorium for optimal farvegengivelse.</li>
+  <li><strong>Levering:</strong> Sælges som uindrammet kunsttryk, pakket forsvarligt og afstivet mod stød under transporten.</li>
+</ul>
 
-The composition is built around **negative space, repetition, and balance** –
-key principles within minimalist fine art photography.
+<hr>
 
----
-
-## Artistic Approach
-
-This work is part of an ongoing exploration of:
-
-- Minimalist coastal landscapes  
-- Pastel-toned color palettes  
-- Long exposure and still water  
-- Silence as a visual element  
-
-Rather than documenting a place, the intention is to simplify it.
-
-To remove distraction.
-
-And to leave only what matters.
-
----
-
-## Location
-
-The photograph was taken at **Als Odde**, where the **Mariagerfjord meets the Kattegat** on Denmark’s east coast.
-
-The area is known for its shallow waters, changing light, and calm atmospheric conditions – ideal for minimalist seascape photography.
-
----
-
-## Prints
-
-This photograph is available as a museum-quality fine art print, suitable for modern and minimalist interiors:
-
-👉 [View print options](/prints/echoes-in-pastel-waters)
-
----
-
-## Explore More
-
-- [Sea & Fjord collection](https://redowlphoto.dk/categories/sea-fjord/)  
-- [Warm Pastels series](https://redowlphoto.dk/categories/warm-pastels/)  
-- [Curated Picks](https://redowlphoto.dk/categories/curated-picks/)
-
----
+<h2>Skræddersyede løsninger & Indramning</h2>
+<p>Billedet sælges standard uden ramme, men ønsker du rådgivning om valg af den helt rigtige ramme, trætype eller passepartout, der fremhæver de bløde pastelfarver i din stue? Eller har du brug for specialstørrelser og akustikprint?</p>
+<a href="mailto:hello@redowlphoto.dk?subject=Foresp%C3%B8rgsel%20p%C3%A5%20ramme%20eller%20specialst%C3%B8rrelse%20-%20Echoes%20in%20Pastel%20Waters" class="btn-primary" style="display: block; text-align: center; padding: 16px;">Kontakt mig vedr. ramme eller tilbud</a>
 
 <style>
 .cewe-feature {
-  margin-top: 24px;
-  padding: 16px;
-  background: #0f172a;
-  border-left: 3px solid #cbd5f5;
-  border-radius: 4px;
+  margin: 1.75rem 0;
+  padding: 16px 18px;
+  background-color: rgba(255, 255, 255, 0.04);
+  border-left: 3px solid #60a5fa;
+  border-radius: 6px;
 }
 
 .cewe-feature p {
-  margin-bottom: 8px;
-  color: #cbd5f5;
+  margin: 0 0 8px 0;
   line-height: 1.6;
 }
 
 .cewe-link {
-  color: #a5b4fc;
+  color: #93c5fd;
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .cewe-link:hover {
   text-decoration: underline;
 }
-</style>
 
----
+html[data-theme="light"] .cewe-feature,
+body.light-mode .cewe-feature {
+  background-color: #f8fafc;
+  border-left-color: #2563eb;
+}
+
+html[data-theme="light"] .cewe-link,
+body.light-mode .cewe-link {
+  color: #2563eb;
+}
+</style>
 
 <!-- SCHEMA START -->
 
@@ -155,6 +124,7 @@ This photograph is available as a museum-quality fine art print, suitable for mo
   "@type": "VisualArtwork",
   "@id": "https://redowlphoto.dk/works/echoes-in-pastel-waters/#artwork",
   "name": "Echoes in Pastel Waters",
+  "inLanguage": "da",
   "creator": {
     "@type": "Person",
     "@id": "https://redowlphoto.dk/#person"
@@ -166,7 +136,7 @@ This photograph is available as a museum-quality fine art print, suitable for mo
     "Minimalism",
     "Seascape Photography"
   ],
-  "description": "Minimalist seascape photograph from Als Odde in Mariagerfjord, Denmark. Wooden poles stand in still pastel-colored water, creating a calm and balanced Nordic composition.",
+  "description": "Minimalistisk kystfotografi fra Als Odde ved Mariager Fjord i Danmark. Gamle træpæle står i blikt, pastelfarvet vand i en rolig og balanceret nordisk komposition.",
   "image": {
     "@type": "ImageObject",
     "contentUrl": "https://redowlphoto.dk/works/echoes-in-pastel-waters/echoes_in_pastel_waters.jpg",
@@ -179,16 +149,18 @@ This photograph is available as a museum-quality fine art print, suitable for mo
   "dateCreated": "2026-06",
   "contentLocation": {
     "@type": "Place",
-    "name": "Als Odde, Mariagerfjord, Denmark"
+    "name": "Als Odde, Mariager Fjord, Danmark"
   },
   "keywords": [
-    "minimalism",
-    "nordic landscape",
-    "seascape",
-    "pastel water",
+    "Allan Andersen",
+    "RedOwlPhoto",
+    "minimalisme",
+    "nordisk landskab",
+    "kystfotografi",
+    "pastel",
     "Als Odde",
-    "Mariagerfjord",
-    "Denmark",
+    "Mariager Fjord",
+    "Danmark",
     "fine art photography"
   ]
 }
