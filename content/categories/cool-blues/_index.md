@@ -3,22 +3,6 @@ title: Kølige blå toner
 slug: cool-blues
 ---
 
-Blue hour pares the landscape down to tone and line. Before sunrise and after
+I den blå time skæres landskabet ind til tone, horisont og enkle linjer. Før solopgang og efter solnedgang falder vand og himmel til ro i kølige overgange, hvor små skift i lyset betyder mere end mange detaljer. Her arbejder jeg langsomt med længere lukkertider og en afdæmpet farveskala, så roligt vand og fjerne kystlinjer får lov til at fylde.
 
-sunset, the sea and sky settle into cool gradients where small shifts in light
-
-matter more than detail. I work slowly here—long exposures, simple horizons,
-
-and a restrained palette—to let calm water and distant shorelines become the
-
-subject. The photographs are less about place than about a temperature of
-
-light; winter dawns at Mariager Fjord, soft evenings on the Kattegat, and the
-
-quiet in between. Minimal elements—a buoy, a jetty, a single boat—give scale
-
-without breaking the spell.
-
-This series gathers blue-hour studies that explore silence, balance and the
-
-subtle distances of Denmark’s coast.
+Motiverne handler mindre om ét bestemt punkt og mere om selve lystemperaturen – stille morgener ved Mariager Fjord, bløde aftener langs Kattegat og roen i landskabet omkring fjorden og kysten. Et enkelt sømærke, en badebro eller en båd i ro giver skala i billedet uden at forstyrre stilheden.
