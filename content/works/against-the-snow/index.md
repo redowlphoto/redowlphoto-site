@@ -1,105 +1,70 @@
 ---
-title: Against the Snow - Minimalist Nordic Winter Fine Art Photography
+title: "Against the Snow"
+slug: "against-the-snow"
+layout: "single-v2"
 draft: false
 date: 2026-01-12
-location: Hadsund, Mariagerfjord, Denmark
-caption: >-
-  In the quiet of winter, a solitary oak tree stands against the snow, its
-  branches etched sharply into the pale landscape. Fog softens the horizon,
-  leaving only form, balance, and stillness.
-
-  This image is part of my ongoing work exploring minimalism and Nordic landscapes, shaped by light, season, and restraint.
-
-  Available as fine art print.
+description: "Minimalist black and white winter fine art photograph from Mariagerfjord, Denmark – a solitary oak tree standing in snow against a foggy horizon."
+location: "Hadsund, Mariagerfjord, Denmark"
+caption: "Solitary oak tree in winter snow and fog, Hadsund, Mariagerfjord (January)."
 cover:
   image: against_the_snow.jpg
-  alt: Solitary oak tree in snow with foggy horizon in Denmark, minimalist Nordic winter landscape
+  alt: Solitary oak tree in snow with foggy horizon in Denmark, minimalist Nordic winter landscape – by Allan Andersen / RedOwlPhoto.
 featured: true
 categories:
-  - portfolio
+- portfolio
 tags:
-  - RedOwlPhoto
-  - Danish winter landscape
-  - Nordic minimalism photography
-  - Scandinavian fine art photo
-  - solitary tree in snow
-  - winter nature Denmark
-  - North Jutland landscape
-  - Himmerland winter scene
-  - minimalist tree photograph
-  - Nordic black and white landscape
-print_url: /prints/against-the-snow
+- Allan Andersen
+- RedOwlPhoto
+- Danish winter landscape
+- Nordic minimalism photography
+- Scandinavian fine art photo
+- solitary tree in snow
+- winter nature Denmark
+- North Jutland landscape
+- Himmerland winter scene
+- minimalist tree photograph
+- Nordic black and white landscape
 ---
 
-<!--more-->
+<p class="intro">
+This photograph captures a quiet winter moment in North Jutland, where a solitary oak tree stands isolated in a snow-covered landscape. Fog dissolves the background, removing distraction and leaving only structure, balance, and presence – a study in stillness, restraint, and Nordic minimalism.
+</p>
 
-**Minimalist winter fine art photography from Denmark**
+{{< print-buy >}}
 
-This photograph captures a quiet winter moment in North Jutland, where a solitary oak tree stands isolated in a snow-covered landscape.
+<h2>The Moment</h2>
+<p>Captured near <strong>Hadsund</strong> in <strong>Mariagerfjord, Denmark</strong>, this image reflects the defining character of the Nordic winter landscape: silence.</p>
+<p>With snow covering the ground and fog softening the horizon, the environment loses depth and complexity. What remains is form. The solitary tree becomes the anchor of the composition – holding space in an otherwise empty landscape.</p>
 
-Fog dissolves the background, removing distraction and leaving only structure, balance, and presence.
+<h2>Artistic Approach</h2>
+<p>This work is part of an ongoing exploration of:</p>
+<ul>
+  <li>Minimalist winter landscapes</li>
+  <li>Black and white tonal reduction</li>
+  <li>Negative space and isolation</li>
+  <li>Silence as a visual element</li>
+</ul>
+<p>Winter simplifies. It removes color, distraction, and noise – leaving only structure, balance, and atmosphere.</p>
 
-The scene is reduced to its essentials.
+<h2>Location</h2>
+<p>The photograph was taken near <strong>Hadsund</strong>, in the <strong>Mariagerfjord</strong> area of northern Denmark. The region is known for its open landscapes, shifting weather, and quiet seasonal transitions – ideal for minimalist Nordic photography.</p>
 
-A study in stillness, restraint, and Nordic minimalism.
+<hr>
 
-Available as a fine art print.
+<h2>Quality and Print</h2>
+<ul>
+  <li><strong>Museum Quality:</strong> Printed on heavyweight Hahnemühle fine art paper with 100+ years of archival color and tonal longevity.</li>
+  <li><strong>Precision:</strong> Smooth tonal transitions and fine detail that preserve the subtle winter mist and crisp branches.</li>
+  <li><strong>Production:</strong> Printed to order by a professional fine art photo lab for optimal monochrome depth.</li>
+  <li><strong>Delivery:</strong> Sold as an unframed fine art print, carefully packaged and reinforced against bending during transit.</li>
+</ul>
 
----
+<hr>
 
-## The Moment
-
-Captured near **Hadsund** in **Mariagerfjord, Denmark**, this image reflects the defining character of the Nordic winter landscape:
-
-Silence.
-
-With snow covering the ground and fog softening the horizon, the environment loses depth and complexity.
-
-What remains is form.
-
-The solitary tree becomes the anchor of the composition – holding space in an otherwise empty landscape.
-
----
-
-## Artistic Approach
-
-This work is part of an ongoing exploration of:
-
-- Minimalist winter landscapes  
-- Black and white tonal reduction  
-- Negative space and isolation  
-- Silence as a visual element  
-
-Winter simplifies.
-
-It removes color, distraction, and noise.
-
-Leaving only structure, balance, and atmosphere.
-
----
-
-## Location
-
-The photograph was taken near **Hadsund**, in the **Mariagerfjord** area of northern Denmark.
-
-The region is known for its open landscapes, shifting weather, and quiet seasonal transitions – ideal for minimalist Nordic photography.
-
----
-
-## Prints
-
-This photograph is available as a museum-quality fine art print, suitable for calm and minimalist interiors:
-
-👉 [View print options](/prints/against-the-snow)
-
----
-
-## Explore More
-
-- [Sea & Fjord collection](https://redowlphoto.dk/categories/sea-fjord/)  
-- [Curated Picks](https://redowlphoto.dk/categories/curated-picks/)
-
----
+<h2>Custom Framing &amp; Bespoke Solutions</h2>
+<p>The photograph is sold unframed as standard, but if you would like advice on choosing the right frame, wood finish, or passepartout to complement your interior – or if you need custom dimensions or acoustic prints – feel free to get in touch.</p>
+<a href="mailto:hello@redowlphoto.dk?subject=Inquiry%20regarding%20framing%20or%20custom%20size%20-%20Against%20the%20Snow" class="btn-primary" style="display: block; text-align: center; padding: 16px;">Contact me regarding framing or custom sizes</a>
 
 <!-- SCHEMA START -->
 
@@ -136,6 +101,8 @@ This photograph is available as a museum-quality fine art print, suitable for ca
     "name": "Hadsund, Mariagerfjord, Denmark"
   },
   "keywords": [
+    "Allan Andersen",
+    "RedOwlPhoto",
     "minimalism",
     "nordic landscape",
     "winter photography",
