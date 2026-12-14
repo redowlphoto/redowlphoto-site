@@ -1,20 +1,8 @@
 ---
-title: Warm Pastels
+title: Varme pasteller
 slug: warm-pastels
 ---
 
-At the edges of day, colour loosens: pink haze over still water, a pale band of
+Når lyset skifter omkring solopgang eller skumring, kan himmel og vand åbne sig i sarte, dæmpede pasteller af rosa, fersken og blød violet. Det er et flygtigt lys, hvor overgangene er nænsomme, og hvor selve atmosfæren bærer billedet.
 
-gold above the horizon, thin clouds catching the last light. I chase these
-
-short windows with gentle shutter speeds and uncluttered compositions so the
-
-light itself can breathe. The mood is open and inviting rather than dramatic,
-
-favouring calm water, low wind and simple foregrounds. Boats, poles and dunes
-
-become quiet anchors for the changing sky.
-
-This series collects pastel-toned dawns and dusks from Mariager Fjord to
-
-Øster Hurup—photographs made to hold warmth, not noise.
+Samlingen rummer rolige natur- og kystmotiver fra Jylland og Mariager Fjord, hvor blide farvetoner skaber en varm, afstemt og nærværende ro på væggen.
