@@ -1,5 +1,5 @@
 ---
-title: Curated Picks
+title: Udvalgte motiver
 slug: curated-picks
 ---
 
