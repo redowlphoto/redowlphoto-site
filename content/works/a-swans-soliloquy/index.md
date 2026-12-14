@@ -1,29 +1,21 @@
 ---
-title: A Swans Soliloquy
+title: "A Swans Soliloquy"
+slug: "a-swans-soliloquy"
 draft: false
 date: 2025-05-12
-location: Mariager Fjord – Hadsund, Himmerland, North Jutland, Denmark
+description: "Kunsttryk af en knopsvane i det stille pastelfarvede forårslys på Mariager Fjord – nordisk minimalisme til din væg."
+location: "Mariager Fjord – Hadsund, Himmerland, Nordjylland, Danmark"
 caption: >-
-  A mute swan drifts across the calm waters of Mariager Fjord on a May morning.
-  The soft pastel reflections of spring light create a quiet atmosphere along
-  the Himmerland fjords.
-
-  <br>
-
-  This photograph is part of my **Mariagerfjord 2026 Calendar** for May 
-
-  <br>
-
-  👉 <a href="http://redowlphoto.dk/calendar2026" style="text-decoration:underline;">Order it here</a>
+  En knopsvane glider lydløst hen over det blikke vand i Mariager Fjord i det bløde forårslys.
 cover:
   image: a-swans-soliloquy.jpg
-  alt: Mute swan gliding on pastel-colored water in spring light, Mariager Fjord,
-    Denmark, photographed in May – by RedOwlPhoto.
+  alt: Mute swan gliding on pastel-colored water in spring light, Mariager Fjord, Denmark, photographed in May – by Allan Andersen / RedOwlPhoto.
 featured: false
 categories:
   - sea-fjord
   - warm-pastels
 tags:
+  - Allan Andersen
   - RedOwlPhoto
   - Mariager Fjord swan
   - May Denmark photo
@@ -35,20 +27,36 @@ tags:
   - Scandinavian fine art nature
   - Nordic minimalist seascape
 ---
-On a quiet May evening, a mute swan glides across the pastel-colored surface of Mariager Fjord.
 
-The calm spring light reflects gently in the water, creating a serene atmosphere typical of Himmerland’s fjords.
+<h1>A Swans Soliloquy</h1>
+<p class="intro">
+Stemningsfuldt kunsttryk af en knopsvane på det blikke vand i Mariager Fjord – fanget på en stille maj-aften, hvor forårslyset farvede fjorden i dæmpede pasteller.
+</p>
 
-Capturing both the elegance of the swan and the unique seasonal light, this scene highlights the subtle beauty of **North Jutland** in springtime.
+{{< print-buy >}}
 
-See more works in my [Sea & Fjord collection](https://redowlphoto.dk/categories/sea-fjord/?utm_source=chatgpt.com)
+<h2>Hvorfor dette motiv?</h2>
+<p>På en vindstille forårsaften ved Mariager Fjord opstår en helt særlig ro, når himlens pastelfarver spejler sig i vandoverfladen. Motivet forener svanens rolige bevægelse med det minimalistiske, nordiske lys, som kendetegner fjordlandskabet i Himmerland – skabt til at bringe stilhed og luft ind i rummet.</p>
 
-and the [Warm Pastels series](https://redowlphoto.dk/categories/warm-pastels/?utm_source=chatgpt.com).
+<!-- Kollektions-boks -->
+<div class="cta-box" style="padding: 20px; border-radius: 8px; margin: 20px 0; border: 1px solid currentColor; opacity: 0.85;">
+  <h3 style="margin-top: 0;">Leder du efter mere til din væg?</h3>
+  <p>Udforsk flere rolige motiver i serierne <a href="/categories/sea-fjord/" style="text-decoration: underline;">Sea &amp; Fjord</a> og <a href="/categories/warm-pastels/" style="text-decoration: underline;">Warm Pastels</a>, eller se hele min samling af kunsttryk fra den danske natur.</p>
+  <a href="/prints/" style="font-weight: bold; text-decoration: underline;">Se hele print-kollektionen her →</a>
+</div>
 
-For a selection of works awarded in international competitions or curated by galleries for exhibitions and sales, you can also visit my [Curated Picks](https://redowlphoto.dk/categories/curated-picks/?utm_source=chatgpt.com).
+<hr>
 
-If you are planning a visit, read more about [Mariager Fjord at Visit Himmerland](https://www.visithimmerland.dk/himmerland/planlaeg-din-tur/mariager-fjord-gdk1098491?utm_source=chatgpt.com)
+<h2>Kvalitet og print</h2>
+<ul>
+  <li><strong>Museumskvalitet:</strong> Printet på kraftigt Hahnemühle fine art papir med 100+ års farveholdbarhed.</li>
+  <li><strong>Præcision:</strong> Blød toneovergang og høj detaljegrad, der bevarer vandets sarte pastelfarver og fjerdragtens nuancer.</li>
+  <li><strong>Fremstilling:</strong> Produceret på bestilling hos professionelt fotolaboratorium for optimal farvegengivelse.</li>
+  <li><strong>Levering:</strong> Sælges som uindrammet kunsttryk, pakket forsvarligt og afstivet mod stød under transporten.</li>
+</ul>
 
-or explore the region at [Visit Himmerland](https://www.visithimmerland.dk?utm_source=chatgpt.com).
+<hr>
 
-<!--more-->
+<h2>Skræddersyede løsninger & Indramning</h2>
+<p>Billedet sælges standard uden ramme, men ønsker du rådgivning om valg af den helt rigtige ramme, trætype eller passepartout, der fremhæver de bløde nuancer i din stue? Eller har du brug for specialstørrelser og akustikprint?</p>
+<a href="mailto:hello@redowlphoto.dk?subject=Foresp%C3%B8rgsel%20p%C3%A5%20ramme%20eller%20specialst%C3%B8rrelse%20-%20A%20Swans%20Soliloquy" class="btn-primary-highlight" style="display: block; text-align: center; padding: 16px;">Kontakt mig vedr. ramme eller tilbud</a>
