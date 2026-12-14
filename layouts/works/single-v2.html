@@ -33,7 +33,7 @@
   {{ end }}
 
   {{ if .Content }}
-    <div class="ro-content" style="margin-top: 1.75rem;">
+    <div class="ro-content">
       {{ .Content }}
     </div>
   {{ end }}
@@ -45,4 +45,53 @@
     </div>
   </div>
 </div>
+
+<style>
+.ro-cap {
+  font-size: 0.9rem;
+  opacity: 0.72;
+  margin-top: 0.65rem;
+}
+
+.ro-content {
+  margin-top: 1.75rem;
+  line-height: 1.7;
+}
+
+.ro-content .intro {
+  margin-bottom: 1.5rem;
+}
+
+.ro-content h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 2.25rem 0 0.75rem 0;
+}
+
+.ro-content p {
+  margin: 0 0 1.15rem 0;
+}
+
+.ro-content ul {
+  list-style: disc;
+  padding-left: 1.35rem;
+  margin: 0.75rem 0 1.5rem 0;
+}
+
+.ro-content li {
+  margin-bottom: 0.6rem;
+  padding-left: 0.25rem;
+}
+
+.ro-content hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 2rem 0;
+}
+
+html[data-theme="light"] .ro-content hr,
+body.light-mode .ro-content hr {
+  border-top-color: #e2e8f0;
+}
+</style>
 {{ end }}
