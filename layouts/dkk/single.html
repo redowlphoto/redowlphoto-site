@@ -10,36 +10,35 @@
     {{ with .Content }}
       <div class="dkk-intro">{{ . }}</div>
     {{ end }}
-    <p class="dkk-note">
+    <div class="dkk-note">
       Du er velkommen til at hente og bruge de små webversioner gratis til privat brug (fx sociale medier – krediter meget gerne RedOwlPhoto).
       Ønsker du billeder i fuld opløsning til print, indramning eller kommerciel brug, kan du vælge dine billeder herunder.
-    </p>
+    </div>
 
-    <div class="dkk-price-wrap">
-      <table class="dkk-price-table">
-        <thead>
-          <tr>
-            <th>Kundetype</th>
-            <th>1–4 stk.</th>
-            <th>5–9 stk.</th>
-            <th>10+ stk.</th>
-          </tr>
-        </thead>
-        <tbody>
-          {{ range slice "privat" "foreninger" "erhverv" }}
-            {{ $p := index $dkkPrices . }}
-            {{ if $p }}
-            <tr>
-              <td>{{ $p.label }}</td>
-              <td>{{ $p.tier_1_4 }} kr./stk.</td>
-              <td>{{ $p.tier_5_9 }} kr./stk.</td>
-              <td>{{ $p.tier_10_plus }} kr./stk.</td>
-            </tr>
-            {{ end }}
+    <div class="dkk-price-section">
+      <div class="dkk-price-grid">
+        {{ range slice "privat" "foreninger" "erhverv" }}
+          {{ $p := index $dkkPrices . }}
+          {{ if $p }}
+          <div class="dkk-price-card">
+            <div class="dkk-price-title">{{ $p.label }}</div>
+            <div class="dkk-price-row">
+              <span>1–4 stk.</span>
+              <strong>{{ $p.tier_1_4 }} kr./stk.</strong>
+            </div>
+            <div class="dkk-price-row">
+              <span>5–9 stk.</span>
+              <strong>{{ $p.tier_5_9 }} kr./stk.</strong>
+            </div>
+            <div class="dkk-price-row">
+              <span>10+ stk.</span>
+              <strong>{{ $p.tier_10_plus }} kr./stk.</strong>
+            </div>
+          </div>
           {{ end }}
-        </tbody>
-      </table>
-      <p class="dkk-price-sub">Stykprisen gælder for alle billeder i kurven, så snart du rammer et rabattrin.</p>
+        {{ end }}
+      </div>
+      <div class="dkk-price-sub">Stykprisen gælder for alle billeder i kurven, så snart du rammer et rabattrin.</div>
     </div>
   </header>
 
@@ -89,7 +88,6 @@
       <ul class="dkk-cart-list" id="dkk-cart-list"></ul>
       <div class="dkk-cart-summary" id="dkk-cart-summary"></div>
       <p class="dkk-cart-hint" id="dkk-cart-hint"></p>
-      <p class="dkk-checkout-msg" id="dkk-checkout-msg" hidden></p>
       <div class="dkk-modal-actions">
         <button type="button" class="dkk-btn" id="dkk-clear-cart">Tøm kurv</button>
         <button type="button" class="dkk-btn dkk-btn-primary" id="dkk-checkout-btn">Gå til betaling</button>
@@ -106,7 +104,7 @@
       <div class="dkk-lb-foot">
         <span id="dkk-lb-name"></span>
         <div class="dkk-lb-actions">
-          <a id="dkk-lb-download" class="dkk-btn" href="#" target="_blank" rel="noopener" download>Hent gratis</a>
+          <a id="dkk-lb-download" class="dkk-btn" href="#" download>Hent gratis</a>
           <button type="button" class="dkk-btn dkk-btn-primary" id="dkk-lb-toggle">Vælg billede</button>
         </div>
       </div>
@@ -117,13 +115,47 @@
 <style>
   .dkk-wrap { max-width: 1180px; margin: 0 auto; padding: 1.5rem 1rem 6.5rem; box-sizing: border-box; }
   .dkk-wrap *, .dkk-wrap *::before, .dkk-wrap *::after { box-sizing: border-box; }
-  .dkk-header h1 { margin: 0 0 0.75rem; }
-  .dkk-note { background: #f4f4f2; color: #222; border-left: 3px solid #222; padding: 0.75rem 1rem; margin: 0 0 1.25rem; font-size: 0.95rem; line-height: 1.5; }
-  .dkk-price-wrap { overflow-x: auto; margin-bottom: 1.5rem; }
-  .dkk-price-table { width: 100%; max-width: 560px; border-collapse: collapse; font-size: 0.92rem; background: #fff; color: #222; }
-  .dkk-price-table th, .dkk-price-table td { border-bottom: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; }
-  .dkk-price-table th { font-weight: 600; background: #fafafa; }
-  .dkk-price-sub { font-size: 0.85rem; opacity: 0.8; margin: 0.4rem 0 0; }
+  .dkk-header h1 { margin: 0 0 0.85rem; }
+  .dkk-note {
+    background: rgba(128, 128, 128, 0.12);
+    border-left: 3px solid currentColor;
+    border-radius: 0 6px 6px 0;
+    color: inherit;
+    padding: 0.85rem 1rem;
+    margin: 0 0 1.25rem;
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+  .dkk-price-section { margin-bottom: 1.5rem; }
+  .dkk-price-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+  .dkk-price-card {
+    background: rgba(128, 128, 128, 0.08);
+    border: 1px solid rgba(128, 128, 128, 0.28);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    color: inherit;
+  }
+  .dkk-price-title {
+    font-weight: 700;
+    font-size: 0.98rem;
+    margin-bottom: 0.55rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+  }
+  .dkk-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75rem;
+    padding: 0.28rem 0;
+    font-size: 0.9rem;
+  }
+  .dkk-price-row span { opacity: 0.85; }
+  .dkk-price-sub { font-size: 0.84rem; opacity: 0.8; margin-top: 0.5rem; color: inherit; }
   .dkk-toolbar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
   .dkk-folders { display: flex; flex-wrap: wrap; gap: 0.5rem; }
   .dkk-search-wrap { display: flex; align-items: center; gap: 0.75rem; margin-left: auto; }
@@ -145,7 +177,7 @@
   .dkk-btn-filter { flex: 0 0 auto; }
   .dkk-btn-filter.is-active { background: #1f2937; border-color: #1f2937; color: #fff; }
   .dkk-btn.is-selected { background: #1f2937; border-color: #1f2937; color: #fff; }
-  .dkk-bar { position: fixed; left: 0; right: 0; bottom: 0; background: #1f2937; color: #fff; padding: 0.75rem 1rem; z-index: 900; box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.18); }
+  .dkk-bar { position: fixed; left: 0; right: 0; bottom: 0; background: #1f2937; color: #fff; padding: 0.75rem 1rem; z-index: 900; border-top: 1px solid rgba(255, 255, 255, 0.14); box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.18); }
   .dkk-bar-inner { max-width: 1180px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .dkk-bar-info { display: flex; flex-direction: column; gap: 0.25rem; }
   .dkk-bar-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; font-size: 0.95rem; }
@@ -157,7 +189,7 @@
   .dkk-modal[hidden], .dkk-bar[hidden], .dkk-folders[hidden] { display: none; }
   .dkk-modal-card { background: #fff; color: #222; width: 100%; max-width: 520px; max-height: 85vh; overflow-y: auto; border-radius: 8px; padding: 1.25rem; }
   .dkk-modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; }
-  .dkk-modal-head h2 { margin: 0; font-size: 1.2rem; }
+  .dkk-modal-head h2 { margin: 0; font-size: 1.2rem; color: #222; }
   .dkk-icon-btn { appearance: none; border: 0; background: transparent; color: inherit; font-size: 1.8rem; line-height: 1; cursor: pointer; padding: 0.25rem 0.5rem; }
   .dkk-modal-type { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; font-size: 0.92rem; }
   .dkk-cart-list { list-style: none; padding: 0; margin: 0 0 1rem; border-top: 1px solid #e5e7eb; }
@@ -166,7 +198,6 @@
   .dkk-cart-summary { font-size: 0.96rem; margin-bottom: 0.35rem; }
   .dkk-cart-hint { font-size: 0.85rem; color: #374151; background: #f3f4f6; padding: 0.55rem 0.75rem; border-radius: 4px; margin: 0.5rem 0 0.75rem; }
   .dkk-cart-hint:empty { display: none; }
-  .dkk-checkout-msg { font-size: 0.88rem; background: #fef3c7; color: #78350f; padding: 0.6rem 0.75rem; border-radius: 4px; margin: 0 0 0.75rem; }
   .dkk-modal-actions { display: flex; gap: 0.5rem; justify-content: flex-end; }
   .dkk-lb-inner { position: relative; max-width: 94vw; max-height: 92vh; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; color: #fff; }
   .dkk-lb-inner img { max-width: 88vw; max-height: 76vh; object-fit: contain; border-radius: 4px; background: #111; }
@@ -177,6 +208,9 @@
   .dkk-lb-foot { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; font-size: 0.9rem; }
   .dkk-lb-actions { display: flex; gap: 0.5rem; }
   .dkk-lb-actions .dkk-btn { flex: 0 0 auto; }
+  @media (max-width: 680px) {
+    .dkk-price-grid { grid-template-columns: 1fr; }
+  }
   @media (max-width: 600px) {
     .dkk-search-wrap { width: 100%; margin-left: 0; }
     .dkk-search { flex: 1; min-width: 0; }
@@ -211,7 +245,6 @@
     cartList: document.getElementById("dkk-cart-list"),
     cartSummary: document.getElementById("dkk-cart-summary"),
     cartHint: document.getElementById("dkk-cart-hint"),
-    checkoutMsg: document.getElementById("dkk-checkout-msg"),
     clearCart: document.getElementById("dkk-clear-cart"),
     checkoutBtn: document.getElementById("dkk-checkout-btn"),
     lightbox: document.getElementById("dkk-lightbox"),
@@ -259,6 +292,10 @@
     return n.toLocaleString("da-DK") + " kr.";
   }
 
+  function downloadUrl(key) {
+    return "https://dkk.redowlphoto.dk/api/download?key=" + encodeURIComponent(key);
+  }
+
   function calcPricing(qty, type) {
     const p = prices[type] || prices.privat;
     if (!p || qty <= 0) {
@@ -302,7 +339,6 @@
     state.customerType = type;
     els.typeBar.value = type;
     els.typeModal.value = type;
-    els.checkoutMsg.hidden = true;
     saveState();
     updateCartUI();
   }
@@ -310,7 +346,6 @@
   function toggleImage(key) {
     if (state.ids.has(key)) state.ids.delete(key);
     else state.ids.add(key);
-    els.checkoutMsg.hidden = true;
     saveState();
     updateCartUI();
     syncCardStates();
@@ -434,9 +469,7 @@
 
       const dl = document.createElement("a");
       dl.className = "dkk-btn";
-      dl.href = img.url;
-      dl.target = "_blank";
-      dl.rel = "noopener";
+      dl.href = downloadUrl(img.key);
       dl.download = img.name;
       dl.textContent = "Hent gratis";
 
@@ -470,7 +503,7 @@
     els.lbImg.src = img.url;
     els.lbImg.alt = img.id;
     els.lbName.textContent = img.id;
-    els.lbDownload.href = img.url;
+    els.lbDownload.href = downloadUrl(img.key);
     els.lbDownload.download = img.name;
     syncLightboxButton();
   }
@@ -502,20 +535,13 @@
 
   els.clearCart.addEventListener("click", () => {
     state.ids.clear();
-    els.checkoutMsg.hidden = true;
     saveState();
     updateCartUI();
     syncCardStates();
   });
 
   els.checkoutBtn.addEventListener("click", () => {
-    const qty = state.ids.size;
-    if (!qty) return;
-    const calc = calcPricing(qty, state.customerType);
-    const label = prices[state.customerType]?.label || state.customerType;
-    els.checkoutMsg.textContent =
-      `Kurven er klar (${qty} stk., ${label}, ${formatKr(calc.total)}). Selve Stripe-betalingen kobles på i næste del af opsætningen.`;
-    els.checkoutMsg.hidden = false;
+    // Kobles på Stripe Checkout i næste step
   });
 
   els.lbClose.addEventListener("click", closeLightbox);
