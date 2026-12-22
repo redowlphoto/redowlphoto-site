@@ -12,7 +12,7 @@ cover:
   alt: Minimalistisk high-key sort-hvid fotografi af et enligt, bladløst træ på en sneklædt mark mellem Hadsund og Als i Danmark – af Allan Andersen / RedOwlPhoto.
 featured: false
 categories:
-- bw
+- sort-hvid
 - portfolio
 tags:
 - Allan Andersen
