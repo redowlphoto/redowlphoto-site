@@ -13,7 +13,7 @@ cover:
 featured: true
 categories:
 - portfolio
-- sort-hvid
+- bw
 tags:
 - Allan Andersen
 - RedOwlPhoto
