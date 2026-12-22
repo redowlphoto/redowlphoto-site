@@ -116,11 +116,29 @@
 </section>
 
 <style>
-  .dkk-wrap { max-width: 1180px; margin: 0 auto; padding: 1.5rem 1rem 6.5rem; box-sizing: border-box; }
+  .dkk-wrap {
+    --dkk-bg-note: transparent;
+    --dkk-bg-box: transparent;
+    --dkk-bg-selected: transparent;
+    --dkk-bg-btn: transparent;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 6.5rem;
+    box-sizing: border-box;
+  }
+  .dark .dkk-wrap,
+  [data-theme="dark"] .dkk-wrap,
+  .dark-mode .dkk-wrap,
+  .dark-theme .dkk-wrap {
+    --dkk-bg-note: rgba(128, 128, 128, 0.12);
+    --dkk-bg-box: rgba(128, 128, 128, 0.08);
+    --dkk-bg-selected: rgba(128, 128, 128, 0.16);
+    --dkk-bg-btn: rgba(128, 128, 128, 0.06);
+  }
   .dkk-wrap *, .dkk-wrap *::before, .dkk-wrap *::after { box-sizing: border-box; }
   .dkk-header h1 { margin: 0 0 0.85rem; }
   .dkk-note {
-    background: rgba(128, 128, 128, 0.12);
+    background: var(--dkk-bg-note);
     border-left: 3px solid currentColor;
     border-radius: 0 6px 6px 0;
     color: inherit;
@@ -136,7 +154,7 @@
     gap: 0.75rem;
   }
   .dkk-price-card {
-    background: rgba(128, 128, 128, 0.08);
+    background: var(--dkk-bg-box);
     border: 1px solid rgba(128, 128, 128, 0.28);
     border-radius: 8px;
     padding: 0.85rem 1rem;
@@ -167,7 +185,7 @@
     border: 1px solid rgba(128, 128, 128, 0.35);
     border-radius: 4px;
     font-size: 0.92rem;
-    background: rgba(128, 128, 128, 0.08);
+    background: var(--dkk-bg-box);
     color: inherit;
     min-width: 210px;
   }
@@ -179,7 +197,7 @@
     border: 1px solid rgba(128, 128, 128, 0.28);
     border-radius: 6px;
     overflow: hidden;
-    background: rgba(128, 128, 128, 0.08);
+    background: var(--dkk-bg-box);
     color: inherit;
     display: flex;
     flex-direction: column;
@@ -187,7 +205,7 @@
   .dkk-card.is-selected {
     border-color: #64748b;
     box-shadow: 0 0 0 1px #64748b;
-    background: rgba(128, 128, 128, 0.16);
+    background: var(--dkk-bg-selected);
   }
   .dkk-thumb-btn { border: 0; padding: 0; margin: 0; background: rgba(128, 128, 128, 0.12); cursor: pointer; display: block; aspect-ratio: 3 / 2; overflow: hidden; }
   .dkk-thumb-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -197,7 +215,7 @@
   .dkk-btn {
     appearance: none;
     border: 1px solid rgba(128, 128, 128, 0.4);
-    background: rgba(128, 128, 128, 0.06);
+    background: var(--dkk-bg-btn);
     color: inherit;
     border-radius: 4px;
     padding: 0.42rem 0.7rem;
