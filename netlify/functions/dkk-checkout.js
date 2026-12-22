@@ -170,8 +170,14 @@ exports.handler = async (event) => {
     params.set(`payment_intent_data[metadata][${k}]`, v);
   }
 
-  // Kræv adresse + firma-/foreningsnavn og tilbyd valgfrit CVR-nummer for foreninger og erhverv
+  // Note ved betalingsknappen om digitalt produkt (gælder alle kundetyper)
+  params.set(
+    "custom_text[submit][message]",
+    "Digitalt produkt: Billederne leveres som download i fuld opløsning via Google Drive. Da produktet er digitalt, gælder der ingen retur- eller fortrydelsesret, når leveringen er påbegyndt."
+  );
+
   if (customerType === "foreninger" || customerType === "erhverv") {
+    // Obligatorisk faktureringsadresse + firma-/foreningsnavn og valgfrit CVR
     params.set("billing_address_collection", "required");
 
     params.set("custom_fields[0][key]", "organisation");
@@ -188,6 +194,25 @@ exports.handler = async (event) => {
     params.set("custom_fields[1][label][custom]", "CVR-nummer");
     params.set("custom_fields[1][type]", "text");
     params.set("custom_fields[1][optional]", "true");
+  } else {
+    // Valgfrit navn, postadresse og telefonnummer for private (maks. 3 custom_fields i Stripe)
+    params.set("custom_fields[0][key]", "navn");
+    params.set("custom_fields[0][label][type]", "custom");
+    params.set("custom_fields[0][label][custom]", "Navn");
+    params.set("custom_fields[0][type]", "text");
+    params.set("custom_fields[0][optional]", "true");
+
+    params.set("custom_fields[1][key]", "adresse");
+    params.set("custom_fields[1][label][type]", "custom");
+    params.set("custom_fields[1][label][custom]", "Postadresse (vej, postnr., by)");
+    params.set("custom_fields[1][type]", "text");
+    params.set("custom_fields[1][optional]", "true");
+
+    params.set("custom_fields[2][key]", "telefon");
+    params.set("custom_fields[2][label][type]", "custom");
+    params.set("custom_fields[2][label][custom]", "Telefonnummer");
+    params.set("custom_fields[2][type]", "text");
+    params.set("custom_fields[2][optional]", "true");
   }
 
   try {
