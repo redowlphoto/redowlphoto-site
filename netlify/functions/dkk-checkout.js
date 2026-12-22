@@ -170,6 +170,26 @@ exports.handler = async (event) => {
     params.set(`payment_intent_data[metadata][${k}]`, v);
   }
 
+  // Kræv adresse + firma-/foreningsnavn og tilbyd valgfrit CVR-nummer for foreninger og erhverv
+  if (customerType === "foreninger" || customerType === "erhverv") {
+    params.set("billing_address_collection", "required");
+
+    params.set("custom_fields[0][key]", "organisation");
+    params.set("custom_fields[0][label][type]", "custom");
+    params.set(
+      "custom_fields[0][label][custom]",
+      customerType === "erhverv" ? "Firmanavn" : "Foreningsnavn"
+    );
+    params.set("custom_fields[0][type]", "text");
+    params.set("custom_fields[0][optional]", "false");
+
+    params.set("custom_fields[1][key]", "cvr");
+    params.set("custom_fields[1][label][type]", "custom");
+    params.set("custom_fields[1][label][custom]", "CVR-nummer");
+    params.set("custom_fields[1][type]", "text");
+    params.set("custom_fields[1][optional]", "true");
+  }
+
   try {
     const stripeRes = await fetch("https://api.stripe.com/v1/checkout/sessions", {
       method: "POST",
