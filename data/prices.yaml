@@ -13,10 +13,10 @@ dkk:
   foreninger:
     label: "Foreninger"
     tier_1_4: 300
-    tier_5_9: 200
+    tier_5_9: 225
     tier_10_plus: 150
   erhverv:
     label: "Erhverv"
     tier_1_4: 900
-    tier_5_9: 600
+    tier_5_9: 700
     tier_10_plus: 500
