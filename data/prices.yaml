@@ -3,3 +3,20 @@ medium: 600
 large: 2500
 calendar: 250
 calendar2: 400
+
+dkk:
+  privat:
+    label: "Privat"
+    tier_1_4: 100
+    tier_5_9: 75
+    tier_10_plus: 50
+  foreninger:
+    label: "Foreninger"
+    tier_1_4: 300
+    tier_5_9: 200
+    tier_10_plus: 150
+  erhverv:
+    label: "Erhverv"
+    tier_1_4: 900
+    tier_5_9: 600
+    tier_10_plus: 500
