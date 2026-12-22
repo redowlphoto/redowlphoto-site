@@ -1,0 +1,574 @@
+{{ define "main" }}
+{{ $dkkPrices := site.Data.prices.dkk }}
+
+<section class="dkk-wrap" id="dkk-gallery-app"
+  data-prefix="{{ .Params.r2_prefix }}"
+  data-prices="{{ $dkkPrices | jsonify }}">
+
+  <header class="dkk-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}
+      <div class="dkk-intro">{{ . }}</div>
+    {{ end }}
+    <p class="dkk-note">
+      Du er velkommen til at hente og bruge de små webversioner gratis til privat brug (fx sociale medier – krediter meget gerne RedOwlPhoto).
+      Ønsker du billeder i fuld opløsning til print, indramning eller kommerciel brug, kan du vælge dine billeder herunder.
+    </p>
+
+    <div class="dkk-price-wrap">
+      <table class="dkk-price-table">
+        <thead>
+          <tr>
+            <th>Kundetype</th>
+            <th>1–4 stk.</th>
+            <th>5–9 stk.</th>
+            <th>10+ stk.</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{ range slice "privat" "foreninger" "erhverv" }}
+            {{ $p := index $dkkPrices . }}
+            {{ if $p }}
+            <tr>
+              <td>{{ $p.label }}</td>
+              <td>{{ $p.tier_1_4 }} kr./stk.</td>
+              <td>{{ $p.tier_5_9 }} kr./stk.</td>
+              <td>{{ $p.tier_10_plus }} kr./stk.</td>
+            </tr>
+            {{ end }}
+          {{ end }}
+        </tbody>
+      </table>
+      <p class="dkk-price-sub">Stykprisen gælder for alle billeder i kurven, så snart du rammer et rabattrin.</p>
+    </div>
+  </header>
+
+  <div class="dkk-toolbar">
+    <div class="dkk-folders" id="dkk-folders" hidden></div>
+    <div class="dkk-search-wrap">
+      <input type="search" id="dkk-search" class="dkk-search" placeholder="Søg på filnavn eller nr..." aria-label="Søg på filnavn eller nummer">
+      <span class="dkk-count" id="dkk-count"></span>
+    </div>
+  </div>
+
+  <p class="dkk-status" id="dkk-status">Henter billeder...</p>
+  <div class="dkk-grid" id="dkk-grid"></div>
+
+  <div class="dkk-bar" id="dkk-bar" hidden>
+    <div class="dkk-bar-inner">
+      <div class="dkk-bar-info">
+        <div class="dkk-bar-row">
+          <strong id="dkk-bar-qty">0 billeder</strong>
+          <select id="dkk-customer-type" class="dkk-select" aria-label="Vælg kundetype">
+            <option value="privat">Privat</option>
+            <option value="foreninger">Foreninger</option>
+            <option value="erhverv">Erhverv</option>
+          </select>
+          <span class="dkk-bar-total" id="dkk-bar-total">0 kr.</span>
+        </div>
+        <div class="dkk-bar-hint" id="dkk-bar-hint"></div>
+      </div>
+      <button type="button" class="dkk-btn dkk-btn-primary" id="dkk-open-cart">Vis kurv</button>
+    </div>
+  </div>
+
+  <div class="dkk-modal" id="dkk-cart-modal" hidden>
+    <div class="dkk-modal-card" role="dialog" aria-modal="true" aria-labelledby="dkk-cart-title">
+      <div class="dkk-modal-head">
+        <h2 id="dkk-cart-title">Din kurv</h2>
+        <button type="button" class="dkk-icon-btn" id="dkk-close-cart" aria-label="Luk kurv">&times;</button>
+      </div>
+      <div class="dkk-modal-type">
+        <label for="dkk-modal-customer-type">Kundetype:</label>
+        <select id="dkk-modal-customer-type" class="dkk-select">
+          <option value="privat">Privat</option>
+          <option value="foreninger">Foreninger</option>
+          <option value="erhverv">Erhverv</option>
+        </select>
+      </div>
+      <ul class="dkk-cart-list" id="dkk-cart-list"></ul>
+      <div class="dkk-cart-summary" id="dkk-cart-summary"></div>
+      <p class="dkk-cart-hint" id="dkk-cart-hint"></p>
+      <p class="dkk-checkout-msg" id="dkk-checkout-msg" hidden></p>
+      <div class="dkk-modal-actions">
+        <button type="button" class="dkk-btn" id="dkk-clear-cart">Tøm kurv</button>
+        <button type="button" class="dkk-btn dkk-btn-primary" id="dkk-checkout-btn">Gå til betaling</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="dkk-modal dkk-lightbox" id="dkk-lightbox" hidden>
+    <div class="dkk-lb-inner" role="dialog" aria-modal="true" aria-label="Billedvisning">
+      <button type="button" class="dkk-icon-btn dkk-lb-close" id="dkk-lb-close" aria-label="Luk">&times;</button>
+      <button type="button" class="dkk-icon-btn dkk-lb-nav dkk-lb-prev" id="dkk-lb-prev" aria-label="Forrige">&lsaquo;</button>
+      <img id="dkk-lb-img" src="" alt="">
+      <button type="button" class="dkk-icon-btn dkk-lb-nav dkk-lb-next" id="dkk-lb-next" aria-label="Næste">&rsaquo;</button>
+      <div class="dkk-lb-foot">
+        <span id="dkk-lb-name"></span>
+        <div class="dkk-lb-actions">
+          <a id="dkk-lb-download" class="dkk-btn" href="#" target="_blank" rel="noopener" download>Hent gratis</a>
+          <button type="button" class="dkk-btn dkk-btn-primary" id="dkk-lb-toggle">Vælg billede</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .dkk-wrap { max-width: 1180px; margin: 0 auto; padding: 1.5rem 1rem 6.5rem; box-sizing: border-box; }
+  .dkk-wrap *, .dkk-wrap *::before, .dkk-wrap *::after { box-sizing: border-box; }
+  .dkk-header h1 { margin: 0 0 0.75rem; }
+  .dkk-note { background: #f4f4f2; color: #222; border-left: 3px solid #222; padding: 0.75rem 1rem; margin: 0 0 1.25rem; font-size: 0.95rem; line-height: 1.5; }
+  .dkk-price-wrap { overflow-x: auto; margin-bottom: 1.5rem; }
+  .dkk-price-table { width: 100%; max-width: 560px; border-collapse: collapse; font-size: 0.92rem; background: #fff; color: #222; }
+  .dkk-price-table th, .dkk-price-table td { border-bottom: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; }
+  .dkk-price-table th { font-weight: 600; background: #fafafa; }
+  .dkk-price-sub { font-size: 0.85rem; opacity: 0.8; margin: 0.4rem 0 0; }
+  .dkk-toolbar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
+  .dkk-folders { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .dkk-search-wrap { display: flex; align-items: center; gap: 0.75rem; margin-left: auto; }
+  .dkk-search { padding: 0.45rem 0.7rem; border: 1px solid #ccc; border-radius: 4px; font-size: 0.92rem; background: #fff; color: #222; min-width: 210px; }
+  .dkk-count { font-size: 0.88rem; opacity: 0.8; white-space: nowrap; }
+  .dkk-status { font-size: 0.95rem; margin: 1.5rem 0; }
+  .dkk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+  .dkk-card { border: 1px solid #ddd; border-radius: 6px; overflow: hidden; background: #fff; color: #222; display: flex; flex-direction: column; }
+  .dkk-card.is-selected { border-color: #1f2937; box-shadow: 0 0 0 2px #1f2937; }
+  .dkk-thumb-btn { border: 0; padding: 0; margin: 0; background: #f2f2f2; cursor: pointer; display: block; aspect-ratio: 3 / 2; overflow: hidden; }
+  .dkk-thumb-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .dkk-card-body { padding: 0.65rem; display: flex; flex-direction: column; gap: 0.55rem; margin-top: auto; }
+  .dkk-card-id { font-size: 0.82rem; color: #444; word-break: break-word; }
+  .dkk-card-actions { display: flex; gap: 0.45rem; }
+  .dkk-btn { appearance: none; border: 1px solid #bbb; background: #fff; color: #222; border-radius: 4px; padding: 0.42rem 0.7rem; font-size: 0.85rem; line-height: 1.2; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; flex: 1; }
+  .dkk-btn:hover { background: #f0f0f0; }
+  .dkk-btn-primary { background: #1f2937; border-color: #1f2937; color: #fff; }
+  .dkk-btn-primary:hover { background: #111827; }
+  .dkk-btn-filter { flex: 0 0 auto; }
+  .dkk-btn-filter.is-active { background: #1f2937; border-color: #1f2937; color: #fff; }
+  .dkk-btn.is-selected { background: #1f2937; border-color: #1f2937; color: #fff; }
+  .dkk-bar { position: fixed; left: 0; right: 0; bottom: 0; background: #1f2937; color: #fff; padding: 0.75rem 1rem; z-index: 900; box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.18); }
+  .dkk-bar-inner { max-width: 1180px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .dkk-bar-info { display: flex; flex-direction: column; gap: 0.25rem; }
+  .dkk-bar-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; font-size: 0.95rem; }
+  .dkk-bar-total { font-weight: 700; }
+  .dkk-bar-hint { font-size: 0.82rem; color: #d1d5db; }
+  .dkk-select { padding: 0.3rem 0.5rem; border-radius: 4px; border: 1px solid #999; background: #fff; color: #222; font-size: 0.88rem; }
+  .dkk-bar .dkk-btn-primary { background: #fff; color: #1f2937; border-color: #fff; flex: 0 0 auto; padding: 0.5rem 1rem; font-weight: 600; }
+  .dkk-modal { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.65); z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+  .dkk-modal[hidden], .dkk-bar[hidden], .dkk-folders[hidden] { display: none; }
+  .dkk-modal-card { background: #fff; color: #222; width: 100%; max-width: 520px; max-height: 85vh; overflow-y: auto; border-radius: 8px; padding: 1.25rem; }
+  .dkk-modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; }
+  .dkk-modal-head h2 { margin: 0; font-size: 1.2rem; }
+  .dkk-icon-btn { appearance: none; border: 0; background: transparent; color: inherit; font-size: 1.8rem; line-height: 1; cursor: pointer; padding: 0.25rem 0.5rem; }
+  .dkk-modal-type { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; font-size: 0.92rem; }
+  .dkk-cart-list { list-style: none; padding: 0; margin: 0 0 1rem; border-top: 1px solid #e5e7eb; }
+  .dkk-cart-list li { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.5rem 0; border-bottom: 1px solid #e5e7eb; font-size: 0.9rem; }
+  .dkk-cart-remove { border: 0; background: transparent; color: #b91c1c; cursor: pointer; font-size: 1.15rem; line-height: 1; padding: 0.2rem 0.4rem; }
+  .dkk-cart-summary { font-size: 0.96rem; margin-bottom: 0.35rem; }
+  .dkk-cart-hint { font-size: 0.85rem; color: #374151; background: #f3f4f6; padding: 0.55rem 0.75rem; border-radius: 4px; margin: 0.5rem 0 0.75rem; }
+  .dkk-cart-hint:empty { display: none; }
+  .dkk-checkout-msg { font-size: 0.88rem; background: #fef3c7; color: #78350f; padding: 0.6rem 0.75rem; border-radius: 4px; margin: 0 0 0.75rem; }
+  .dkk-modal-actions { display: flex; gap: 0.5rem; justify-content: flex-end; }
+  .dkk-lb-inner { position: relative; max-width: 94vw; max-height: 92vh; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; color: #fff; }
+  .dkk-lb-inner img { max-width: 88vw; max-height: 76vh; object-fit: contain; border-radius: 4px; background: #111; }
+  .dkk-lb-close { position: absolute; top: -2.4rem; right: 0; color: #fff; }
+  .dkk-lb-nav { position: absolute; top: 50%; transform: translateY(-50%); color: #fff; background: rgba(0, 0, 0, 0.45); border-radius: 4px; font-size: 2.2rem; padding: 0.2rem 0.65rem; }
+  .dkk-lb-prev { left: 0.4rem; }
+  .dkk-lb-next { right: 0.4rem; }
+  .dkk-lb-foot { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; font-size: 0.9rem; }
+  .dkk-lb-actions { display: flex; gap: 0.5rem; }
+  .dkk-lb-actions .dkk-btn { flex: 0 0 auto; }
+  @media (max-width: 600px) {
+    .dkk-search-wrap { width: 100%; margin-left: 0; }
+    .dkk-search { flex: 1; min-width: 0; }
+    .dkk-bar-inner { flex-direction: column; align-items: stretch; }
+  }
+</style>
+
+<script>
+(() => {
+  const app = document.getElementById("dkk-gallery-app");
+  if (!app) return;
+
+  const prefix = (app.dataset.prefix || "").trim();
+  const prices = JSON.parse(app.dataset.prices || "{}");
+  const storageKey = "dkk_cart_" + prefix;
+
+  const els = {
+    folders: document.getElementById("dkk-folders"),
+    search: document.getElementById("dkk-search"),
+    count: document.getElementById("dkk-count"),
+    status: document.getElementById("dkk-status"),
+    grid: document.getElementById("dkk-grid"),
+    bar: document.getElementById("dkk-bar"),
+    barQty: document.getElementById("dkk-bar-qty"),
+    barTotal: document.getElementById("dkk-bar-total"),
+    barHint: document.getElementById("dkk-bar-hint"),
+    typeBar: document.getElementById("dkk-customer-type"),
+    typeModal: document.getElementById("dkk-modal-customer-type"),
+    openCart: document.getElementById("dkk-open-cart"),
+    cartModal: document.getElementById("dkk-cart-modal"),
+    closeCart: document.getElementById("dkk-close-cart"),
+    cartList: document.getElementById("dkk-cart-list"),
+    cartSummary: document.getElementById("dkk-cart-summary"),
+    cartHint: document.getElementById("dkk-cart-hint"),
+    checkoutMsg: document.getElementById("dkk-checkout-msg"),
+    clearCart: document.getElementById("dkk-clear-cart"),
+    checkoutBtn: document.getElementById("dkk-checkout-btn"),
+    lightbox: document.getElementById("dkk-lightbox"),
+    lbClose: document.getElementById("dkk-lb-close"),
+    lbPrev: document.getElementById("dkk-lb-prev"),
+    lbNext: document.getElementById("dkk-lb-next"),
+    lbImg: document.getElementById("dkk-lb-img"),
+    lbName: document.getElementById("dkk-lb-name"),
+    lbDownload: document.getElementById("dkk-lb-download"),
+    lbToggle: document.getElementById("dkk-lb-toggle"),
+  };
+
+  let allImages = [];
+  let visibleImages = [];
+  let imageMap = new Map();
+  let activeFolder = "";
+  let lbIndex = -1;
+
+  const state = loadState();
+
+  function loadState() {
+    try {
+      const raw = sessionStorage.getItem(storageKey);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        return {
+          ids: new Set(Array.isArray(parsed.ids) ? parsed.ids : []),
+          customerType: prices[parsed.customerType] ? parsed.customerType : "privat",
+        };
+      }
+    } catch (_) {}
+    return { ids: new Set(), customerType: "privat" };
+  }
+
+  function saveState() {
+    try {
+      sessionStorage.setItem(storageKey, JSON.stringify({
+        ids: [...state.ids],
+        customerType: state.customerType,
+      }));
+    } catch (_) {}
+  }
+
+  function formatKr(n) {
+    return n.toLocaleString("da-DK") + " kr.";
+  }
+
+  function calcPricing(qty, type) {
+    const p = prices[type] || prices.privat;
+    if (!p || qty <= 0) {
+      return { qty: 0, unitPrice: 0, total: 0, tierLabel: "", hint: "" };
+    }
+    let unitPrice, tierLabel, nextThreshold = null, nextUnitPrice = null;
+    if (qty >= 10) {
+      unitPrice = p.tier_10_plus;
+      tierLabel = "10+ stk.";
+    } else if (qty >= 5) {
+      unitPrice = p.tier_5_9;
+      tierLabel = "5–9 stk.";
+      nextThreshold = 10;
+      nextUnitPrice = p.tier_10_plus;
+    } else {
+      unitPrice = p.tier_1_4;
+      tierLabel = "1–4 stk.";
+      nextThreshold = 5;
+      nextUnitPrice = p.tier_5_9;
+    }
+    const total = qty * unitPrice;
+    let hint = "";
+    if (nextThreshold) {
+      const needed = nextThreshold - qty;
+      const nextTotal = nextThreshold * nextUnitPrice;
+      const diff = nextTotal - total;
+      const word = needed === 1 ? "billede" : "billeder";
+      if (diff < 0) {
+        hint = `Tilføj ${needed} ${word} mere (${nextThreshold} i alt) og spar ${formatKr(Math.abs(diff))} på hele ordren.`;
+      } else if (diff === 0) {
+        hint = `Tilføj ${needed} ${word} mere og få dem med til samme totalpris (${formatKr(nextTotal)}).`;
+      } else {
+        hint = `Tilføj ${needed} ${word} mere for ${formatKr(nextUnitPrice)}/stk. (${nextThreshold} stk. for ${formatKr(nextTotal)}).`;
+      }
+    }
+    return { qty, unitPrice, total, tierLabel, hint };
+  }
+
+  function setCustomerType(type) {
+    if (!prices[type]) return;
+    state.customerType = type;
+    els.typeBar.value = type;
+    els.typeModal.value = type;
+    els.checkoutMsg.hidden = true;
+    saveState();
+    updateCartUI();
+  }
+
+  function toggleImage(key) {
+    if (state.ids.has(key)) state.ids.delete(key);
+    else state.ids.add(key);
+    els.checkoutMsg.hidden = true;
+    saveState();
+    updateCartUI();
+    syncCardStates();
+    if (lbIndex >= 0) syncLightboxButton();
+  }
+
+  function syncCardStates() {
+    els.grid.querySelectorAll(".dkk-card").forEach((card) => {
+      const isSelected = state.ids.has(card.dataset.key);
+      card.classList.toggle("is-selected", isSelected);
+      const btn = card.querySelector(".dkk-toggle-btn");
+      if (btn) {
+        btn.classList.toggle("is-selected", isSelected);
+        btn.textContent = isSelected ? "Valgt" : "Vælg";
+      }
+    });
+  }
+
+  function updateCartUI() {
+    const qty = state.ids.size;
+    const calc = calcPricing(qty, state.customerType);
+    const label = qty === 1 ? "1 billede" : `${qty} billeder`;
+
+    els.bar.hidden = qty === 0;
+    els.barQty.textContent = label;
+    els.barTotal.textContent = formatKr(calc.total);
+    els.barHint.textContent = calc.hint;
+
+    els.cartList.innerHTML = "";
+    [...state.ids].forEach((key) => {
+      const img = imageMap.get(key);
+      const li = document.createElement("li");
+      const nameSpan = document.createElement("span");
+      nameSpan.textContent = img ? img.id : key;
+      const rmBtn = document.createElement("button");
+      rmBtn.type = "button";
+      rmBtn.className = "dkk-cart-remove";
+      rmBtn.setAttribute("aria-label", "Fjern " + (img ? img.id : key));
+      rmBtn.textContent = "×";
+      rmBtn.addEventListener("click", () => toggleImage(key));
+      li.append(nameSpan, rmBtn);
+      els.cartList.appendChild(li);
+    });
+
+    if (qty > 0) {
+      els.cartSummary.textContent = `${label} × ${formatKr(calc.unitPrice)} (${calc.tierLabel}) = ${formatKr(calc.total)}`;
+    } else {
+      els.cartSummary.textContent = "Kurven er tom.";
+    }
+    els.cartHint.textContent = calc.hint;
+    els.checkoutBtn.disabled = qty === 0;
+  }
+
+  function renderFolders(folders) {
+    if (!folders.length) {
+      els.folders.hidden = true;
+      return;
+    }
+    els.folders.hidden = false;
+    els.folders.innerHTML = "";
+    const options = [{ label: "Alle", value: "" }, ...folders.map((f) => ({ label: f, value: f }))];
+    options.forEach((opt) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "dkk-btn dkk-btn-filter" + (activeFolder === opt.value ? " is-active" : "");
+      btn.textContent = opt.label;
+      btn.addEventListener("click", () => {
+        activeFolder = opt.value;
+        els.folders.querySelectorAll("button").forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        renderGrid();
+      });
+      els.folders.appendChild(btn);
+    });
+  }
+
+  function renderGrid() {
+    const q = els.search.value.trim().toLowerCase();
+    visibleImages = allImages.filter((img) => {
+      if (activeFolder && img.folder !== activeFolder) return false;
+      if (q && !img.name.toLowerCase().includes(q) && !img.id.toLowerCase().includes(q)) return false;
+      return true;
+    });
+
+    els.count.textContent = `${visibleImages.length} af ${allImages.length} billeder`;
+    els.grid.innerHTML = "";
+
+    if (!visibleImages.length) {
+      els.status.textContent = "Ingen billeder matcher din søgning.";
+      els.status.hidden = false;
+      return;
+    }
+    els.status.hidden = true;
+
+    visibleImages.forEach((img, idx) => {
+      const isSelected = state.ids.has(img.key);
+      const card = document.createElement("article");
+      card.className = "dkk-card" + (isSelected ? " is-selected" : "");
+      card.dataset.key = img.key;
+
+      const thumbBtn = document.createElement("button");
+      thumbBtn.type = "button";
+      thumbBtn.className = "dkk-thumb-btn";
+      thumbBtn.setAttribute("aria-label", "Forstør " + img.id);
+      const elImg = document.createElement("img");
+      elImg.src = img.url;
+      elImg.alt = img.id;
+      elImg.loading = "lazy";
+      thumbBtn.appendChild(elImg);
+      thumbBtn.addEventListener("click", () => openLightbox(idx));
+
+      const body = document.createElement("div");
+      body.className = "dkk-card-body";
+
+      const title = document.createElement("div");
+      title.className = "dkk-card-id";
+      title.textContent = img.id;
+
+      const actions = document.createElement("div");
+      actions.className = "dkk-card-actions";
+
+      const dl = document.createElement("a");
+      dl.className = "dkk-btn";
+      dl.href = img.url;
+      dl.target = "_blank";
+      dl.rel = "noopener";
+      dl.download = img.name;
+      dl.textContent = "Hent gratis";
+
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "dkk-btn dkk-toggle-btn" + (isSelected ? " is-selected" : "");
+      toggle.textContent = isSelected ? "Valgt" : "Vælg";
+      toggle.addEventListener("click", () => toggleImage(img.key));
+
+      actions.append(dl, toggle);
+      body.append(title, actions);
+      card.append(thumbBtn, body);
+      els.grid.appendChild(card);
+    });
+  }
+
+  function openLightbox(idx) {
+    lbIndex = idx;
+    updateLightbox();
+    els.lightbox.hidden = false;
+  }
+
+  function closeLightbox() {
+    els.lightbox.hidden = true;
+    lbIndex = -1;
+  }
+
+  function updateLightbox() {
+    const img = visibleImages[lbIndex];
+    if (!img) return;
+    els.lbImg.src = img.url;
+    els.lbImg.alt = img.id;
+    els.lbName.textContent = img.id;
+    els.lbDownload.href = img.url;
+    els.lbDownload.download = img.name;
+    syncLightboxButton();
+  }
+
+  function syncLightboxButton() {
+    const img = visibleImages[lbIndex];
+    if (!img) return;
+    const isSelected = state.ids.has(img.key);
+    els.lbToggle.textContent = isSelected ? "Fjern fra kurv" : "Vælg billede";
+  }
+
+  function moveLightbox(delta) {
+    if (!visibleImages.length) return;
+    lbIndex = (lbIndex + delta + visibleImages.length) % visibleImages.length;
+    updateLightbox();
+  }
+
+  els.typeBar.value = state.customerType;
+  els.typeModal.value = state.customerType;
+  els.typeBar.addEventListener("change", (e) => setCustomerType(e.target.value));
+  els.typeModal.addEventListener("change", (e) => setCustomerType(e.target.value));
+  els.search.addEventListener("input", renderGrid);
+
+  els.openCart.addEventListener("click", () => { els.cartModal.hidden = false; });
+  els.closeCart.addEventListener("click", () => { els.cartModal.hidden = true; });
+  els.cartModal.addEventListener("click", (e) => {
+    if (e.target === els.cartModal) els.cartModal.hidden = true;
+  });
+
+  els.clearCart.addEventListener("click", () => {
+    state.ids.clear();
+    els.checkoutMsg.hidden = true;
+    saveState();
+    updateCartUI();
+    syncCardStates();
+  });
+
+  els.checkoutBtn.addEventListener("click", () => {
+    const qty = state.ids.size;
+    if (!qty) return;
+    const calc = calcPricing(qty, state.customerType);
+    const label = prices[state.customerType]?.label || state.customerType;
+    els.checkoutMsg.textContent =
+      `Kurven er klar (${qty} stk., ${label}, ${formatKr(calc.total)}). Selve Stripe-betalingen kobles på i næste del af opsætningen.`;
+    els.checkoutMsg.hidden = false;
+  });
+
+  els.lbClose.addEventListener("click", closeLightbox);
+  els.lbPrev.addEventListener("click", () => moveLightbox(-1));
+  els.lbNext.addEventListener("click", () => moveLightbox(1));
+  els.lbToggle.addEventListener("click", () => {
+    const img = visibleImages[lbIndex];
+    if (img) toggleImage(img.key);
+  });
+  els.lightbox.addEventListener("click", (e) => {
+    if (e.target === els.lightbox) closeLightbox();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (!els.lightbox.hidden) closeLightbox();
+      else if (!els.cartModal.hidden) els.cartModal.hidden = true;
+    } else if (!els.lightbox.hidden) {
+      if (e.key === "ArrowLeft") moveLightbox(-1);
+      if (e.key === "ArrowRight") moveLightbox(1);
+    }
+  });
+
+  async function init() {
+    if (!prefix) {
+      els.status.textContent = "Mangler r2_prefix på siden.";
+      return;
+    }
+    try {
+      const apiUrl = "https://dkk.redowlphoto.dk/api/list?prefix=" + encodeURIComponent(prefix);
+      const res = await fetch(apiUrl);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json();
+      allImages = Array.isArray(data.images) ? data.images : [];
+      imageMap = new Map(allImages.map((img) => [img.key, img]));
+
+      if (allImages.length) {
+        [...state.ids].forEach((k) => {
+          if (!imageMap.has(k)) state.ids.delete(k);
+        });
+        saveState();
+      }
+
+      renderFolders(Array.isArray(data.folders) ? data.folders : []);
+      renderGrid();
+      updateCartUI();
+    } catch (err) {
+      els.status.textContent = "Kunne ikke hente billedlisten lige nu. Prøv at genindlæse siden.";
+      console.error("DKK gallery load error:", err);
+    }
+  }
+
+  init();
+})();
+</script>
+{{ end }}
