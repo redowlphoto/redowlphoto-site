@@ -1,0 +1,91 @@
+{{ define "main" }}
+<section class="dkk-tak-wrap">
+  <div class="dkk-tak-card">
+    <h1>{{ .Title }}</h1>
+    <div class="dkk-tak-text">
+      Din betaling er gennemført. Jeg finder dine valgte billeder i fuld opløsning frem og sender et download-link via Google Drive til den e-mailadresse, du angav ved betalingen.
+    </div>
+    <div class="dkk-tak-note">
+      Husk eventuelt at tjekke spam-mappen, hvis du ikke ser mailen. Har du spørgsmål til din ordre, er du velkommen til at kontakte mig via hjemmesiden.
+    </div>
+    <div class="dkk-tak-ref" id="dkk-tak-ref" hidden></div>
+    <div class="dkk-tak-actions">
+      <a class="dkk-tak-btn" id="dkk-tak-back" href="/">Tilbage til forsiden</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .dkk-tak-wrap { max-width: 680px; margin: 0 auto; padding: 2.5rem 1rem 4rem; box-sizing: border-box; }
+  .dkk-tak-card {
+    background: rgba(128, 128, 128, 0.08);
+    border: 1px solid rgba(128, 128, 128, 0.28);
+    border-radius: 8px;
+    padding: 1.75rem 1.5rem;
+    color: inherit;
+  }
+  .dkk-tak-card h1 { margin: 0 0 1rem; color: inherit; }
+  .dkk-tak-text { font-size: 1rem; line-height: 1.6; margin-bottom: 1rem; color: inherit; }
+  .dkk-tak-note {
+    background: rgba(128, 128, 128, 0.12);
+    border-left: 3px solid currentColor;
+    border-radius: 0 6px 6px 0;
+    padding: 0.8rem 1rem;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    margin-bottom: 1.25rem;
+    color: inherit;
+  }
+  .dkk-tak-ref { font-size: 0.84rem; opacity: 0.8; margin-bottom: 1.25rem; word-break: break-all; color: inherit; }
+  .dkk-tak-ref[hidden] { display: none; }
+  .dkk-tak-actions { display: flex; gap: 0.75rem; }
+  .dkk-tak-btn {
+    appearance: none;
+    border: 1px solid #64748b;
+    background: #3b4d63;
+    color: #fff !important;
+    border-radius: 4px;
+    padding: 0.55rem 1rem;
+    font-size: 0.92rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+  }
+  .dkk-tak-btn:hover { background: #475c75; }
+</style>
+
+<script>
+(() => {
+  const params = new URLSearchParams(window.location.search);
+  const sessionId = (params.get("session_id") || "").trim();
+  const prefix = (params.get("prefix") || "").trim();
+  const back = (params.get("back") || "").trim();
+
+  if (sessionId) {
+    try {
+      if (prefix) {
+        sessionStorage.removeItem("dkk_cart_" + prefix);
+      } else {
+        Object.keys(sessionStorage).forEach((k) => {
+          if (k.startsWith("dkk_cart_")) sessionStorage.removeItem(k);
+        });
+      }
+    } catch (_) {}
+
+    const refEl = document.getElementById("dkk-tak-ref");
+    if (refEl) {
+      refEl.textContent = "Ordrenummer (Stripe): " + sessionId;
+      refEl.hidden = false;
+    }
+  }
+
+  if (back && /^\/dkk\/[a-z0-9/_-]*$/i.test(back)) {
+    const backBtn = document.getElementById("dkk-tak-back");
+    if (backBtn) {
+      backBtn.href = back;
+      backBtn.textContent = "Tilbage til galleriet";
+    }
+  }
+})();
+</script>
+{{ end }}
