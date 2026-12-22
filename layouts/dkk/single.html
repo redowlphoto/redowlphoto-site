@@ -3,6 +3,8 @@
 
 <section class="dkk-wrap" id="dkk-gallery-app"
   data-prefix="{{ .Params.r2_prefix }}"
+  data-title="{{ .Title }}"
+  data-path="{{ .RelPermalink }}"
   data-prices="{{ $dkkPrices | jsonify }}">
 
   <header class="dkk-header">
@@ -88,6 +90,7 @@
       <ul class="dkk-cart-list" id="dkk-cart-list"></ul>
       <div class="dkk-cart-summary" id="dkk-cart-summary"></div>
       <p class="dkk-cart-hint" id="dkk-cart-hint"></p>
+      <p class="dkk-cart-error" id="dkk-cart-error" hidden></p>
       <div class="dkk-modal-actions">
         <button type="button" class="dkk-btn" id="dkk-clear-cart">Tøm kurv</button>
         <button type="button" class="dkk-btn dkk-btn-primary" id="dkk-checkout-btn">Gå til betaling</button>
@@ -208,6 +211,7 @@
     flex: 1;
   }
   .dkk-btn:hover { background: rgba(128, 128, 128, 0.18); }
+  .dkk-btn:disabled { opacity: 0.65; cursor: wait; }
   .dkk-btn-primary { background: #3b4d63; border-color: #64748b; color: #fff; }
   .dkk-btn-primary:hover { background: #475c75; }
   .dkk-btn-filter { flex: 0 0 auto; }
@@ -224,7 +228,7 @@
   .dkk-select { padding: 0.3rem 0.5rem; border-radius: 4px; border: 1px solid #999; background: #fff; color: #222; font-size: 0.88rem; }
   .dkk-bar .dkk-btn-primary { background: #fff; color: #1f2937; border-color: #fff; flex: 0 0 auto; padding: 0.5rem 1rem; font-weight: 600; }
   .dkk-modal { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.65); z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 1rem; }
-  .dkk-modal[hidden], .dkk-bar[hidden], .dkk-folders[hidden] { display: none; }
+  .dkk-modal[hidden], .dkk-bar[hidden], .dkk-folders[hidden], .dkk-cart-error[hidden] { display: none; }
   .dkk-modal-card { background: #fff; color: #222; width: 100%; max-width: 520px; max-height: 85vh; overflow-y: auto; border-radius: 8px; padding: 1.25rem; }
   .dkk-modal-card .dkk-btn-primary { background: #1f2937; border-color: #1f2937; color: #fff; }
   .dkk-modal-card .dkk-btn-primary:hover { background: #111827; }
@@ -238,6 +242,7 @@
   .dkk-cart-summary { font-size: 0.96rem; margin-bottom: 0.35rem; }
   .dkk-cart-hint { font-size: 0.85rem; color: #374151; background: #f3f4f6; padding: 0.55rem 0.75rem; border-radius: 4px; margin: 0.5rem 0 0.75rem; }
   .dkk-cart-hint:empty { display: none; }
+  .dkk-cart-error { font-size: 0.88rem; color: #991b1b; background: #fee2e2; padding: 0.55rem 0.75rem; border-radius: 4px; margin: 0 0 0.75rem; }
   .dkk-modal-actions { display: flex; gap: 0.5rem; justify-content: flex-end; }
   .dkk-lb-inner { position: relative; max-width: 94vw; max-height: 92vh; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; color: #fff; }
   .dkk-lb-inner img { max-width: 88vw; max-height: 76vh; object-fit: contain; border-radius: 4px; background: #111; }
@@ -264,6 +269,8 @@
   if (!app) return;
 
   const prefix = (app.dataset.prefix || "").trim();
+  const galleryTitle = (app.dataset.title || "DKK-galleri").trim();
+  const galleryPath = (app.dataset.path || window.location.pathname).trim();
   const prices = JSON.parse(app.dataset.prices || "{}");
   const storageKey = "dkk_cart_" + prefix;
 
@@ -285,6 +292,7 @@
     cartList: document.getElementById("dkk-cart-list"),
     cartSummary: document.getElementById("dkk-cart-summary"),
     cartHint: document.getElementById("dkk-cart-hint"),
+    cartError: document.getElementById("dkk-cart-error"),
     clearCart: document.getElementById("dkk-clear-cart"),
     checkoutBtn: document.getElementById("dkk-checkout-btn"),
     lightbox: document.getElementById("dkk-lightbox"),
@@ -302,6 +310,7 @@
   let imageMap = new Map();
   let activeFolder = "";
   let lbIndex = -1;
+  let checkingOut = false;
 
   const state = loadState();
 
@@ -334,6 +343,22 @@
 
   function downloadUrl(key) {
     return "https://dkk.redowlphoto.dk/api/download?key=" + encodeURIComponent(key);
+  }
+
+  function showCartError(msg) {
+    if (!msg) {
+      els.cartError.textContent = "";
+      els.cartError.hidden = true;
+      return;
+    }
+    els.cartError.textContent = msg;
+    els.cartError.hidden = false;
+  }
+
+  function resetCheckoutButton() {
+    checkingOut = false;
+    els.checkoutBtn.textContent = "Gå til betaling";
+    els.checkoutBtn.disabled = state.ids.size === 0;
   }
 
   function calcPricing(qty, type) {
@@ -379,6 +404,7 @@
     state.customerType = type;
     els.typeBar.value = type;
     els.typeModal.value = type;
+    showCartError("");
     saveState();
     updateCartUI();
   }
@@ -386,6 +412,7 @@
   function toggleImage(key) {
     if (state.ids.has(key)) state.ids.delete(key);
     else state.ids.add(key);
+    showCartError("");
     saveState();
     updateCartUI();
     syncCardStates();
@@ -436,7 +463,7 @@
       els.cartSummary.textContent = "Kurven er tom.";
     }
     els.cartHint.textContent = calc.hint;
-    els.checkoutBtn.disabled = qty === 0;
+    if (!checkingOut) els.checkoutBtn.disabled = qty === 0;
   }
 
   function renderFolders(folders) {
@@ -567,7 +594,10 @@
   els.typeModal.addEventListener("change", (e) => setCustomerType(e.target.value));
   els.search.addEventListener("input", renderGrid);
 
-  els.openCart.addEventListener("click", () => { els.cartModal.hidden = false; });
+  els.openCart.addEventListener("click", () => {
+    showCartError("");
+    els.cartModal.hidden = false;
+  });
   els.closeCart.addEventListener("click", () => { els.cartModal.hidden = true; });
   els.cartModal.addEventListener("click", (e) => {
     if (e.target === els.cartModal) els.cartModal.hidden = true;
@@ -575,13 +605,44 @@
 
   els.clearCart.addEventListener("click", () => {
     state.ids.clear();
+    showCartError("");
     saveState();
     updateCartUI();
     syncCardStates();
   });
 
-  els.checkoutBtn.addEventListener("click", () => {
-    // Kobles på Stripe Checkout i næste step
+  els.checkoutBtn.addEventListener("click", async () => {
+    if (checkingOut || state.ids.size === 0) return;
+    checkingOut = true;
+    showCartError("");
+    els.checkoutBtn.disabled = true;
+    els.checkoutBtn.textContent = "Sender til betaling...";
+
+    try {
+      const res = await fetch("/.netlify/functions/dkk-checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          prefix,
+          customerType: state.customerType,
+          keys: [...state.ids],
+          galleryTitle,
+          galleryPath,
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.url) {
+        throw new Error(data.error || "Kunne ikke starte betalingen. Prøv igen.");
+      }
+      window.location.href = data.url;
+    } catch (err) {
+      resetCheckoutButton();
+      showCartError(err.message || "Kunne ikke starte betalingen. Prøv igen.");
+    }
+  });
+
+  window.addEventListener("pageshow", (e) => {
+    if (e.persisted) resetCheckoutButton();
   });
 
   els.lbClose.addEventListener("click", closeLightbox);
