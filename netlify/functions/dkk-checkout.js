@@ -173,7 +173,7 @@ exports.handler = async (event) => {
   // Note ved betalingsknappen om digitalt produkt (gælder alle kundetyper)
   params.set(
     "custom_text[submit][message]",
-    "Digitalt produkt: Billederne leveres som download i fuld opløsning via Google Drive. Da produktet er digitalt, gælder der ingen retur- eller fortrydelsesret, når leveringen er påbegyndt."
+    "Digitalt produkt: Billederne leveres som download i fuld opløsning via et download link. Da produktet er digitalt, gælder der ingen retur- eller fortrydelsesret, når leveringen er påbegyndt."
   );
 
   if (customerType === "foreninger" || customerType === "erhverv") {
