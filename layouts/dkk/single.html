@@ -47,9 +47,8 @@
   <div class="dkk-toolbar">
     <div class="dkk-folders" id="dkk-folders" hidden></div>
     <div class="dkk-search-wrap">
-      <input type="search" id="dkk-search" class="dkk-search" placeholder="Søg på filnavn eller nr..." aria-label="Søg på katalognummer eller filnavn">
-      <input type="search" id="dkk-sponsor" class="dkk-search dkk-search-sponsor" list="dkk-sponsor-list" placeholder="Sponsor..." aria-label="Søg på sponsor" hidden>
-      <datalist id="dkk-sponsor-list"></datalist>
+      <input type="search" id="dkk-search" class="dkk-search" placeholder="Katalognr., sponsor, tags eller filnavn..." aria-label="Søg på katalognummer, sponsor, tags eller filnavn">
+      <datalist id="dkk-tag-list"></datalist>
       <div class="dkk-time-wrap" id="dkk-time-wrap" hidden>
         <label class="dkk-time-label" for="dkk-time-from">Kl.</label>
         <input type="time" id="dkk-time-from" class="dkk-time-input" aria-label="Klokkeslæt fra">
@@ -198,9 +197,9 @@
     font-size: 0.9rem;
     background: var(--dkk-bg-box);
     color: inherit;
-    min-width: 215px;
+    min-width: 280px;
+    max-width: 100%;
   }
-  .dkk-search-sponsor { min-width: 155px; }
   .dkk-search::placeholder { color: inherit; opacity: 0.6; }
   .dkk-time-wrap { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.88rem; }
   .dkk-time-label { opacity: 0.85; }
@@ -272,7 +271,7 @@
   .dkk-select { padding: 0.3rem 0.5rem; border-radius: 4px; border: 1px solid #999; background: #fff; color: #222; font-size: 0.88rem; }
   .dkk-bar .dkk-btn-primary { background: #fff; color: #1f2937; border-color: #fff; flex: 0 0 auto; padding: 0.5rem 1rem; font-weight: 600; }
   .dkk-modal { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.65); z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 1rem; }
-  .dkk-modal[hidden], .dkk-bar[hidden], .dkk-folders[hidden], .dkk-cart-error[hidden], .dkk-search[hidden], .dkk-time-wrap[hidden], .dkk-btn-reset[hidden] { display: none; }
+  .dkk-modal[hidden], .dkk-bar[hidden], .dkk-folders[hidden], .dkk-cart-error[hidden], .dkk-time-wrap[hidden], .dkk-btn-reset[hidden] { display: none; }
   .dkk-modal-card { background: #fff; color: #222; width: 100%; max-width: 520px; max-height: 85vh; overflow-y: auto; border-radius: 8px; padding: 1.25rem; }
   .dkk-modal-card .dkk-btn-primary { background: #1f2937; border-color: #1f2937; color: #fff; }
   .dkk-modal-card .dkk-btn-primary:hover { background: #111827; }
@@ -302,7 +301,7 @@
   }
   @media (max-width: 600px) {
     .dkk-search-wrap { width: 100%; margin-left: 0; }
-    .dkk-search, .dkk-search-sponsor { flex: 1 1 140px; min-width: 0; }
+    .dkk-search { flex: 1 1 180px; min-width: 0; }
     .dkk-time-wrap { width: 100%; }
     .dkk-time-input { flex: 1; }
     .dkk-bar-inner { flex-direction: column; align-items: stretch; }
@@ -323,8 +322,7 @@
   const els = {
     folders: document.getElementById("dkk-folders"),
     search: document.getElementById("dkk-search"),
-    sponsor: document.getElementById("dkk-sponsor"),
-    sponsorList: document.getElementById("dkk-sponsor-list"),
+    tagList: document.getElementById("dkk-tag-list"),
     timeWrap: document.getElementById("dkk-time-wrap"),
     timeFrom: document.getElementById("dkk-time-from"),
     timeTo: document.getElementById("dkk-time-to"),
@@ -360,8 +358,8 @@
   let allImages = [];
   let visibleImages = [];
   let imageMap = new Map();
+  let existingNumTags = new Set();
   let activeFolder = "";
-  let hasAnyKat = false;
   let lbIndex = -1;
   let checkingOut = false;
 
@@ -398,13 +396,21 @@
     return "https://dkk.redowlphoto.dk/api/download?key=" + encodeURIComponent(key);
   }
 
-  function normKat(val) {
+  function getImageTags(img) {
+    if (Array.isArray(img.tags) && img.tags.length) return img.tags;
+    const legacy = [];
+    if (Array.isArray(img.kat)) legacy.push(...img.kat);
+    if (Array.isArray(img.sponsor)) legacy.push(...img.sponsor);
+    return legacy;
+  }
+
+  function normNum(val) {
     const cleaned = String(val || "")
       .trim()
       .toLowerCase()
-      .replace(/^(?:kat(?:alog)?|nr)[-_\s]*/, "");
+      .replace(/^(?:kat(?:alog)?|nr)\.?[-_\s]*/, "");
     const m = /^0*(\d+)([a-z]?)$/.exec(cleaned);
-    return m ? m[1] + m[2] : cleaned;
+    return m ? m[1] + m[2] : "";
   }
 
   function showCartError(msg) {
@@ -551,57 +557,76 @@
     });
   }
 
-  function renderMetadataControls(apiSponsors) {
-    hasAnyKat = allImages.some((img) => Array.isArray(img.kat) && img.kat.length > 0);
-    if (hasAnyKat) {
-      els.search.placeholder = "Katalognr. (fx 0217) eller filnavn...";
-    }
+  function renderMetadataControls(apiTags) {
+    existingNumTags = new Set();
+    allImages.forEach((img) => {
+      getImageTags(img).forEach((t) => {
+        const n = normNum(t);
+        if (n) existingNumTags.add(n);
+      });
+    });
 
-    const sponsors = Array.isArray(apiSponsors) && apiSponsors.length
-      ? apiSponsors
-      : [...new Set(allImages.flatMap((img) => (Array.isArray(img.sponsor) ? img.sponsor : [])))].sort((a, b) => a.localeCompare(b, "da"));
+    const allTags = Array.isArray(apiTags) && apiTags.length
+      ? apiTags
+      : [...new Set(allImages.flatMap((img) => getImageTags(img)))].sort((a, b) =>
+          a.localeCompare(b, "da", { numeric: true })
+        );
 
-    els.sponsorList.innerHTML = "";
-    sponsors.forEach((s) => {
+    // Vis kun tekst-tags i forslagslisten, så dropdown'en ikke fyldes med tal
+    const suggestions = allTags.filter((t) => !normNum(t));
+    els.tagList.innerHTML = "";
+    suggestions.forEach((s) => {
       const opt = document.createElement("option");
       opt.value = s;
-      els.sponsorList.appendChild(opt);
+      els.tagList.appendChild(opt);
     });
-    els.sponsor.hidden = sponsors.length === 0;
+    if (suggestions.length > 0) {
+      els.search.setAttribute("list", "dkk-tag-list");
+    } else {
+      els.search.removeAttribute("list");
+    }
 
     const hasAnyTime = allImages.some((img) => Boolean(img.time));
     els.timeWrap.hidden = !hasAnyTime;
   }
 
   function renderGrid() {
-    const q = els.search.value.trim().toLowerCase();
-    const sp = els.sponsor.value.trim().toLowerCase();
+    const qRaw = els.search.value.trim().toLowerCase();
+    const qNormalized = qRaw.replace(/\b(kat(?:alog)?|nr)\.?[\s_-]+(\d+[a-z]?)\b/g, "$1$2");
+    const tokens = qNormalized.split(/\s+/).filter(Boolean);
     const tFrom = els.timeFrom.value.trim();
     const tTo = els.timeTo.value.trim();
 
-    const isKatPrefixQuery = /^(?:kat(?:alog)?|nr)[-_\s]*([0-9]+[a-z]?)$/i.test(q);
-    const isDigitsOnlyQuery = /^\d+$/.test(q);
-    const qKatNorm = normKat(q);
-
-    els.resetFilters.hidden = !(q || sp || tFrom || tTo || activeFolder);
+    els.resetFilters.hidden = !(qRaw || tFrom || tTo || activeFolder);
 
     visibleImages = allImages.filter((img) => {
       if (activeFolder && img.folder !== activeFolder) return false;
 
-      if (q) {
-        const kats = Array.isArray(img.kat) ? img.kat : [];
-        if (isKatPrefixQuery || (hasAnyKat && isDigitsOnlyQuery)) {
-          if (!kats.some((k) => normKat(k) === qKatNorm)) return false;
-        } else {
-          const matchName = img.name.toLowerCase().includes(q) || img.id.toLowerCase().includes(q);
-          const matchKat = kats.some((k) => k.toLowerCase().includes(q) || normKat(k) === qKatNorm);
-          if (!matchName && !matchKat) return false;
-        }
-      }
+      if (tokens.length) {
+        const tags = getImageTags(img);
+        const nameLow = (img.name || "").toLowerCase();
+        const idLow = (img.id || "").toLowerCase();
+        const folderLow = (img.folder || "").toLowerCase();
+        const tagsLow = tags.map((t) => t.toLowerCase());
+        const tagsNum = tags.map((t) => normNum(t)).filter(Boolean);
 
-      if (sp) {
-        const imgSponsors = Array.isArray(img.sponsor) ? img.sponsor : [];
-        if (!imgSponsors.some((name) => name.toLowerCase().includes(sp))) return false;
+        const allMatch = tokens.every((tok) => {
+          const isKatPrefix = /^(?:kat(?:alog)?|nr)\.?([0-9]+[a-z]?)$/.test(tok);
+          const isDigitsOnly = /^\d+$/.test(tok);
+          const tokNum = normNum(tok);
+
+          if (isKatPrefix || (isDigitsOnly && tokNum && existingNumTags.has(tokNum))) {
+            return tagsNum.includes(tokNum);
+          }
+
+          return (
+            nameLow.includes(tok) ||
+            idLow.includes(tok) ||
+            folderLow.includes(tok) ||
+            tagsLow.some((t) => t.includes(tok))
+          );
+        });
+        if (!allMatch) return false;
       }
 
       if (tFrom || tTo) {
@@ -648,9 +673,10 @@
       title.className = "dkk-card-id";
       title.textContent = img.id;
 
+      const tags = getImageTags(img);
       const metaParts = [];
       if (img.time) metaParts.push(`Kl. ${img.time}`);
-      if (Array.isArray(img.kat) && img.kat.length) metaParts.push(`Kat. ${img.kat.join(", ")}`);
+      if (tags.length) metaParts.push(tags.join(", "));
 
       const actions = document.createElement("div");
       actions.className = "dkk-card-actions";
@@ -699,10 +725,10 @@
     if (!img) return;
     els.lbImg.src = img.url;
     els.lbImg.alt = img.id;
+    const tags = getImageTags(img);
     const lbParts = [img.id];
     if (img.time) lbParts.push(`Kl. ${img.time}`);
-    if (Array.isArray(img.kat) && img.kat.length) lbParts.push(`Kat. ${img.kat.join(", ")}`);
-    if (Array.isArray(img.sponsor) && img.sponsor.length) lbParts.push(`Sponsor: ${img.sponsor.join(", ")}`);
+    if (tags.length) lbParts.push(tags.join(", "));
     els.lbName.textContent = lbParts.join(" · ");
     els.lbDownload.href = downloadUrl(img.key);
     els.lbDownload.download = img.name;
@@ -727,12 +753,10 @@
   els.typeBar.addEventListener("change", (e) => setCustomerType(e.target.value));
   els.typeModal.addEventListener("change", (e) => setCustomerType(e.target.value));
   els.search.addEventListener("input", renderGrid);
-  els.sponsor.addEventListener("input", renderGrid);
   els.timeFrom.addEventListener("input", renderGrid);
   els.timeTo.addEventListener("input", renderGrid);
   els.resetFilters.addEventListener("click", () => {
     els.search.value = "";
-    els.sponsor.value = "";
     els.timeFrom.value = "";
     els.timeTo.value = "";
     activeFolder = "";
@@ -833,7 +857,7 @@
       }
 
       renderFolders(Array.isArray(data.folders) ? data.folders : []);
-      renderMetadataControls(data.sponsors);
+      renderMetadataControls(data.tags);
       renderGrid();
       updateCartUI();
     } catch (err) {
